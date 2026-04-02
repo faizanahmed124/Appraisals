@@ -1,11 +1,5 @@
 # PMS Next.js Finance Website Template
 
-#### Preview
-
- - [Demo](https://themewagon.github.io/pms-investment-services/)
-
-#### Download
- - [Download from ThemeWagon](https://themewagon.com/themes/pms-investment-services/)
 
 ## Getting Started
 
@@ -31,11 +25,6 @@ bun dev
 
 ## Author 
 ```
-Design and code is completely written by CodesCandy and development team. 
+Design and code is completely written by Faizan and . 
 ```
 
-## License
-
- - Design and Code is Copyright &copy; <a href="https://codescandy.com/" target="_blank">CodesCandy</a>
- - Licensed cover under [MIT]
- - Distributed by <a href="https://themewagon.com" target="_blank">ThemeWagon</a>
