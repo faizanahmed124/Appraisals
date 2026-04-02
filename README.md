@@ -25,6 +25,6 @@ bun dev
 
 ## Author 
 ```
-Design and code is completely written by Faizan and . 
+Design and code is completely written by Faizan 
 ```
 
