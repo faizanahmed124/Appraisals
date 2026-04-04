@@ -101,7 +101,7 @@ planning.
                   className="w-32 h-32 rounded-full mx-auto mb-4 object-cover"
                 />
                 <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">Rajesh Mehta</h3>
-                <p className="text-cyan-700 font-sans mb-4">Founder & CEO</p>
+                <p className="text-green-700 font-sans mb-4">Founder & CEO</p>
                 <p className="text-gray-700 font-sans text-sm">
                   25+ years in investment management. Former VP at Goldman Sachs. CFA charterholder with expertise in
                   equity research and portfolio construction.
@@ -117,7 +117,7 @@ planning.
                   className="w-32 h-32 rounded-full mx-auto mb-4 object-cover"
                 />
                 <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">Priya Sharma</h3>
-                <p className="text-cyan-700 font-sans mb-4">Chief Investment Officer</p>
+                <p className="text-green-700 font-sans mb-4">Chief Investment Officer</p>
                 <p className="text-gray-700 font-sans text-sm">
                   20+ years in asset management. Former fund manager at HDFC AMC. Specializes in risk management and
                   alternative investments.
@@ -133,7 +133,7 @@ planning.
                   className="w-32 h-32 rounded-full mx-auto mb-4 object-cover"
                 />
                 <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">Amit Kumar</h3>
-                <p className="text-cyan-700 font-sans mb-4">Head of Research</p>
+                <p className="text-green-700 font-sans mb-4">Head of Research</p>
                 <p className="text-gray-700 font-sans text-sm">
                   15+ years in equity research. Former analyst at Morgan Stanley. Expert in fundamental analysis and
                   sector rotation strategies.
@@ -148,48 +148,46 @@ planning.
       <section className="py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-serif font-black text-gray-900 mb-4">Our Investment Approach</h2>
+            <h2 className="text-4xl font-serif font-black text-gray-900 mb-4">Mission & Vision Statement:</h2>
             <p className="text-xl text-gray-700 max-w-3xl mx-auto font-sans">
-              A disciplined, research-driven methodology that has delivered consistent results across market cycles.
-            </p>
+             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
             <div>
               <div className="space-y-6">
                 <div className="flex items-start space-x-4">
-                  <CheckCircle className="h-6 w-6 text-cyan-700 mt-1 flex-shrink-0" />
+                  <CheckCircle className="h-6 w-6 text-green-700 mt-1 flex-shrink-0" />
                   <div>
-                    <h3 className="text-lg font-serif font-bold text-gray-900 mb-2">Rigorous Research Process</h3>
+                    <h3 className="text-lg font-serif font-bold text-gray-900 mb-2">Deliver Accurate & Reliable Evaluations</h3>
                     <p className="text-gray-700 font-sans">
-                      Our investment decisions are backed by comprehensive fundamental analysis, technical research, and
-                      macroeconomic insights.
+                     To provide precise, transparent, and dependable property and asset evaluation services across residential, commercial, industrial, and government sectors.
                     </p>
                   </div>
                 </div>
                 <div className="flex items-start space-x-4">
-                  <CheckCircle className="h-6 w-6 text-cyan-700 mt-1 flex-shrink-0" />
+                  <CheckCircle className="h-6 w-6 text-green-700 mt-1 flex-shrink-0" />
                   <div>
-                    <h3 className="text-lg font-serif font-bold text-gray-900 mb-2">Risk-Adjusted Returns</h3>
+                    <h3 className="text-lg font-serif font-bold text-gray-900 mb-2">Maintain Professional & Ethical Standards</h3>
                     <p className="text-gray-700 font-sans">
-                      We focus on generating superior risk-adjusted returns rather than chasing short-term performance.
+                     To uphold the highest industry regulations, ethical practices, and professional integrity while ensuring complete client satisfaction.
                     </p>
                   </div>
                 </div>
                 <div className="flex items-start space-x-4">
-                  <CheckCircle className="h-6 w-6 text-cyan-700 mt-1 flex-shrink-0" />
+                  <CheckCircle className="h-6 w-6 text-green-700 mt-1 flex-shrink-0" />
                   <div>
-                    <h3 className="text-lg font-serif font-bold text-gray-900 mb-2">Active Portfolio Management</h3>
+                    <h3 className="text-lg font-serif font-bold text-gray-900 mb-2">Leverage Expertise & Technology</h3>
                     <p className="text-gray-700 font-sans">
-                      Continuous monitoring and rebalancing to adapt to changing market conditions and opportunities.
+                      To combine the knowledge of specialized engineers with advanced appraisal technologies for efficient and data-driven assessments.
                     </p>
                   </div>
                 </div>
                 <div className="flex items-start space-x-4">
-                  <CheckCircle className="h-6 w-6 text-cyan-700 mt-1 flex-shrink-0" />
+                  <CheckCircle className="h-6 w-6 text-green-700 mt-1 flex-shrink-0" />
                   <div>
-                    <h3 className="text-lg font-serif font-bold text-gray-900 mb-2">Long-term Perspective</h3>
+                    <h3 className="text-lg font-serif font-bold text-gray-900 mb-2">Support Clients with Strategic Insights</h3>
                     <p className="text-gray-700 font-sans">
-                      We invest with a long-term horizon, focusing on sustainable wealth creation over market cycles.
+                      To empower individuals, businesses, and government entities through comprehensive financial analysis, risk assessment, and value optimization strategies.
                     </p>
                   </div>
                 </div>
@@ -217,121 +215,126 @@ planning.
           </div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             <div className="text-center">
-              <div className="text-4xl font-serif font-black text-cyan-700 mb-2">20+</div>
+              <div className="text-4xl font-serif font-black text-green-700 mb-2">10+</div>
               <div className="text-gray-700 font-sans">Years of Experience</div>
             </div>
             <div className="text-center">
-              <div className="text-4xl font-serif font-black text-cyan-700 mb-2">₹500Cr+</div>
-              <div className="text-gray-700 font-sans">Assets Under Management</div>
+              <div className="text-4xl font-serif font-black text-green-700 mb-2">1000+</div>
+              <div className="text-gray-700 font-sans">Assets Successfully Evaluated</div>
             </div>
             <div className="text-center">
-              <div className="text-4xl font-serif font-black text-cyan-700 mb-2">200+</div>
+              <div className="text-4xl font-serif font-black text-green-700 mb-2">200+</div>
               <div className="text-gray-700 font-sans">Satisfied Clients</div>
             </div>
             <div className="text-center">
-              <div className="text-4xl font-serif font-black text-cyan-700 mb-2">15.2%</div>
-              <div className="text-gray-700 font-sans">Average Annual Returns</div>
+              <div className="text-4xl font-serif font-black text-green-700 mb-2">100%</div>
+              <div className="text-gray-700 font-sans">ACompliance & Reporting Accuracy </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="py-20 bg-cyan-700">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-4xl font-serif font-black text-white mb-4">Ready to Partner with Us?</h2>
-          <p className="text-xl text-cyan-100 mb-8 font-sans">
-            Join our family of successful investors and experience the difference that professional portfolio management
-            can make.
-          </p>
-          <Link href="/consultation">
-            <Button size="lg" className="bg-white text-cyan-700 hover:bg-gray-100 px-8 py-4 text-lg font-sans">
-              Schedule a Consultation
-            </Button>
-          </Link>
-        </div>
-      </section>
+    
 
       {/* Footer */}
-      <footer className="bg-gray-900 text-white py-16">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-            <div>
-              <h3 className="text-2xl font-serif font-black text-cyan-400 mb-4">PMS Investment Services</h3>
-              <p className="text-gray-400 font-sans mb-4">
-                Empowering your financial future with expertise, transparency, and unwavering trust.
-              </p>
-              <div className="text-sm text-gray-400 font-sans">
-                <p>SEBI Registered Investment Advisor</p>
-                <p>Registration No: INA000012345</p>
-              </div>
-            </div>
-            <div>
-              <h4 className="text-lg font-serif font-bold mb-4">Services</h4>
-              <ul className="space-y-2 text-gray-400 font-sans">
-                <li>
-                  <Link href="/services/portfolio-management" className="hover:text-cyan-400 transition-colors">
-                    Portfolio Management
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/services/wealth-planning" className="hover:text-cyan-400 transition-colors">
-                    Wealth Planning
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/services/risk-assessment" className="hover:text-cyan-400 transition-colors">
-                    Risk Assessment
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/services/tax-optimization" className="hover:text-cyan-400 transition-colors">
-                    Tax Optimization
-                  </Link>
-                </li>
-              </ul>
-            </div>
-            <div>
-              <h4 className="text-lg font-serif font-bold mb-4">Company</h4>
-              <ul className="space-y-2 text-gray-400 font-sans">
-                <li>
-                  <Link href="/about" className="hover:text-cyan-400 transition-colors">
-                    About Us
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/about#team" className="hover:text-cyan-400 transition-colors">
-                    Our Team
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/contact" className="hover:text-cyan-400 transition-colors">
-                    Careers
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/contact" className="hover:text-cyan-400 transition-colors">
-                    Contact
-                  </Link>
-                </li>
-              </ul>
-            </div>
-            <div>
-              <h4 className="text-lg font-serif font-bold mb-4">Contact Info</h4>
-              <div className="space-y-2 text-gray-400 font-sans">
-                <p>📧 info@pmsinvestment.com</p>
-                <p>📞 +91 98765 43210</p>
-                <p>📍 Mumbai, Maharashtra</p>
-              </div>
-            </div>
-          </div>
-          <div className="border-t border-gray-800 mt-12 pt-8 text-center">
-            <p className="text-gray-400 font-sans">
-              © 2024 PMS Investment Services. All rights reserved by <a href="https://codescandy.com/" target="_blank">CodesCandy</a>. Distributed by <a href="https://themewagon.com" target="_blank">ThemeWagon</a>.
-            </p>
-          </div>
+      {/* Footer */}
+<footer className="bg-gray-900 text-white py-16">
+  <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+
+      {/* Company Info */}
+      <div>
+        <h3 className="text-2xl font-serif font-black text-green-400 mb-4">
+          M/s Appraisals
+        </h3>
+        <p className="text-gray-400 font-sans mb-4">
+          Providing accurate, reliable, and professional property and asset
+          evaluation services with integrity, expertise, and industry compliance.
+        </p>
+        <div className="text-sm text-gray-400 font-sans">
+          <p>Professional Property & Asset Evaluation Services</p>
+          <p>Trusted by Individuals, Businesses & Government Entities</p>
         </div>
-      </footer>
+      </div>
+
+      {/* Services */}
+      <div>
+        <h4 className="text-lg font-serif font-bold mb-4">Services</h4>
+        <ul className="space-y-2 text-gray-400 font-sans">
+          <li>
+            <Link href="/services/property-evaluation" className="hover:text-green-400 transition-colors">
+              Property Evaluation
+            </Link>
+          </li>
+          <li>
+            <Link href="/services/project-assessment" className="hover:text-green-400 transition-colors">
+              Project Assessment
+            </Link>
+          </li>
+          <li>
+            <Link href="/services/machinery-valuation" className="hover:text-green-400 transition-colors">
+              Machinery Valuation
+            </Link>
+          </li>
+          <li>
+            <Link href="/services/financial-analysis" className="hover:text-green-400 transition-colors">
+              Financial & Risk Analysis
+            </Link>
+          </li>
+        </ul>
+      </div>
+
+      {/* Company */}
+      <div>
+        <h4 className="text-lg font-serif font-bold mb-4">Company</h4>
+        <ul className="space-y-2 text-gray-400 font-sans">
+          <li>
+            <Link href="/about" className="hover:text-green-400 transition-colors">
+              About Us
+            </Link>
+          </li>
+          <li>
+            <Link href="/about#mission" className="hover:text-green-400 transition-colors">
+              Mission & Vision
+            </Link>
+          </li>
+          <li>
+            <Link href="/services" className="hover:text-green-400 transition-colors">
+              Our Services
+            </Link>
+          </li>
+          <li>
+            <Link href="/contact" className="hover:text-green-400 transition-colors">
+              Contact Us
+            </Link>
+          </li>
+        </ul>
+      </div>
+
+      {/* Contact Info */}
+      <div>
+        <h4 className="text-lg font-serif font-bold mb-4">Contact Info</h4>
+        <div className="space-y-2 text-gray-400 font-sans">
+          <p>📧 appraisals786@gmail.com</p>
+          <p>📞 042-35709939, 042-35709807</p>
+          <p>📱 0308-4617881</p>
+          <p>
+            📍 Head Office: 1st Floor, Building #99, Block K, Phase 1C, 
+            Near PTCL Office, DHA, Lahore.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    {/* Bottom Bar */}
+    <div className="border-t border-gray-800 mt-12 pt-8 text-center">
+      <p className="text-gray-400 font-sans">
+        © {new Date().getFullYear()} M/s Appraisals. All Rights Reserved.
+      </p>
+    </div>
+  </div>
+</footer>
     </div>
   )
 }

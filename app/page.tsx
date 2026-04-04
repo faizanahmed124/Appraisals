@@ -417,7 +417,7 @@ properties and assets, including land, infrastructure, andreal estate, to determ
       </section>
 
       {/* Plans & Fees */}
-      <section id="pricing" className="py-20 bg-gray-50">
+      {/* <section id="pricing" className="py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-serif font-black text-gray-900 mb-4">Plans & Fees Overview</h2>
@@ -530,177 +530,195 @@ properties and assets, including land, infrastructure, andreal estate, to determ
             </Card>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* FAQs */}
       <section className="py-20 bg-white">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl font-serif font-black text-gray-900 mb-4">Frequently Asked Questions</h2>
-            <p className="text-xl text-gray-600 font-sans">
-              Get answers to common questions about our portfolio management services.
-            </p>
-          </div>
-          <Accordion type="single" collapsible className="space-y-4">
-            <AccordionItem value="item-1" className="border border-gray-200 rounded-lg px-6">
-              <AccordionTrigger className="text-left font-serif font-bold text-gray-900 hover:text-green-600">
-                What is the minimum investment amount?
-              </AccordionTrigger>
-              <AccordionContent className="text-gray-600 font-sans">
-                Our minimum investment varies by plan: ₹25 Lakhs for Essential, ₹50 Lakhs for Premium, and ₹1 Crore for
-                Elite. This ensures we can provide the level of personalized service and diversification that our
-                clients deserve.
-              </AccordionContent>
-            </AccordionItem>
-            <AccordionItem value="item-2" className="border border-gray-200 rounded-lg px-6">
-              <AccordionTrigger className="text-left font-serif font-bold text-gray-900 hover:text-green-600">
-                How often will I receive portfolio updates?
-              </AccordionTrigger>
-              <AccordionContent className="text-gray-600 font-sans">
-                Update frequency depends on your plan: Quarterly for Essential, Monthly for Premium, and Weekly
-                monitoring for Elite clients. All clients have 24/7 online access to their portfolio performance and can
-                request updates anytime.
-              </AccordionContent>
-            </AccordionItem>
-            <AccordionItem value="item-3" className="border border-gray-200 rounded-lg px-6">
-              <AccordionTrigger className="text-left font-serif font-bold text-gray-900 hover:text-green-600">
-                What types of investments do you focus on?
-              </AccordionTrigger>
-              <AccordionContent className="text-gray-600 font-sans">
-                We invest across a diversified range of asset classes including equities, fixed income, commodities, and
-                alternative investments. Our approach is tailored to each client's risk profile and investment
-                objectives.
-              </AccordionContent>
-            </AccordionItem>
-            <AccordionItem value="item-4" className="border border-gray-200 rounded-lg px-6">
-              <AccordionTrigger className="text-left font-serif font-bold text-gray-900 hover:text-green-600">
-                How do you ensure the security of my investments?
-              </AccordionTrigger>
-              <AccordionContent className="text-gray-600 font-sans">
-                We are registered with SEBI and follow all regulatory guidelines. Your investments are held in your name
-                with qualified custodians, and we maintain comprehensive insurance coverage. We also employ advanced
-                cybersecurity measures to protect your data.
-              </AccordionContent>
-            </AccordionItem>
-            <AccordionItem value="item-5" className="border border-gray-200 rounded-lg px-6">
-              <AccordionTrigger className="text-left font-serif font-bold text-gray-900 hover:text-green-600">
-                Can I withdraw my investments anytime?
-              </AccordionTrigger>
-              <AccordionContent className="text-gray-600 font-sans">
-                Yes, you can request withdrawals at any time. Most withdrawals are processed within 3-5 business days,
-                though some alternative investments may have longer redemption periods. We'll always communicate any
-                restrictions upfront.
-              </AccordionContent>
-            </AccordionItem>
-          </Accordion>
-        </div>
-      </section>
+  <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <div className="text-center mb-16">
+      <h2 className="text-4xl font-serif font-black text-gray-900 mb-4">
+        Frequently Asked Questions
+      </h2>
 
-      {/* CTA Section */}
-      <section className="py-20 bg-green-600">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-4xl font-serif font-black text-white mb-4">Ready to Start Your Investment Journey?</h2>
-          <p className="text-xl text-green-100 mb-8 font-sans">
-            Take the first step towards securing your financial future with our expert portfolio management services.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/consultation">
-              <Button size="lg" className="bg-white text-green-600 hover:bg-gray-100 px-8 py-4 text-lg font-sans">
-                Schedule a Consultation
-                <ArrowRight className="ml-2 h-5 w-5" />
-              </Button>
-            </Link>
-            <Button
-              size="lg"
-              variant="outline"
-              className="border-white text-white hover:bg-white hover:text-green-600 px-8 py-4 text-lg font-sans bg-transparent"
-            >
-              Download Brochure
-            </Button>
-          </div>
-        </div>
-      </section>
+      <p className="text-xl text-gray-600 font-sans">
+        Find answers to common questions about our appraisal, valuation, and consultancy services.
+      </p>
+    </div>
+
+    <Accordion type="single" collapsible className="space-y-4">
+
+      {/* FAQ 1 */}
+      <AccordionItem value="item-1" className="border border-gray-200 rounded-lg px-6">
+        <AccordionTrigger className="text-left font-serif font-bold text-gray-900 hover:text-green-600">
+          What types of valuation services do you provide?
+        </AccordionTrigger>
+
+        <AccordionContent className="text-gray-600 font-sans">
+          We provide comprehensive valuation services including land and building valuation,
+          commercial and residential property assessment, plant & machinery valuation,
+          business evaluation, stock and inventory assessment, and project feasibility analysis.
+        </AccordionContent>
+      </AccordionItem>
+
+      {/* FAQ 2 */}
+      <AccordionItem value="item-2" className="border border-gray-200 rounded-lg px-6">
+        <AccordionTrigger className="text-left font-serif font-bold text-gray-900 hover:text-green-600">
+          How long does a valuation process take?
+        </AccordionTrigger>
+
+        <AccordionContent className="text-gray-600 font-sans">
+          The timeline depends on the complexity and type of asset being evaluated.
+          Most standard property valuations are completed within 3–5 working days,
+          while large industrial or project evaluations may require additional time
+          for detailed analysis and reporting.
+        </AccordionContent>
+      </AccordionItem>
+
+      {/* FAQ 3 */}
+      <AccordionItem value="item-3" className="border border-gray-200 rounded-lg px-6">
+        <AccordionTrigger className="text-left font-serif font-bold text-gray-900 hover:text-green-600">
+          Are your valuation reports acceptable for banks and government institutions?
+        </AccordionTrigger>
+
+        <AccordionContent className="text-gray-600 font-sans">
+          Yes. Our reports follow professional standards and industry regulations,
+          making them suitable for banking purposes, financial institutions,
+          legal documentation, audits, and government sector requirements.
+        </AccordionContent>
+      </AccordionItem>
+
+      {/* FAQ 4 */}
+      <AccordionItem value="item-4" className="border border-gray-200 rounded-lg px-6">
+        <AccordionTrigger className="text-left font-serif font-bold text-gray-900 hover:text-green-600">
+          What factors are considered during an appraisal?
+        </AccordionTrigger>
+
+        <AccordionContent className="text-gray-600 font-sans">
+          Our evaluations consider market trends, location value, asset condition,
+          depreciation, demand analysis, comparative market data, future projections,
+          regulatory policies, and overall financial risk assessment to ensure
+          accurate and reliable results.
+        </AccordionContent>
+      </AccordionItem>
+
+      {/* FAQ 5 */}
+      <AccordionItem value="item-5" className="border border-gray-200 rounded-lg px-6">
+        <AccordionTrigger className="text-left font-serif font-bold text-gray-900 hover:text-green-600">
+          How can I schedule a consultation or request a valuation?
+        </AccordionTrigger>
+
+        <AccordionContent className="text-gray-600 font-sans">
+          You can schedule a consultation through our website form, call our office
+          directly, or email us with your requirements. Our team will review your
+          request and arrange a consultation at your convenience.
+        </AccordionContent>
+      </AccordionItem>
+
+    </Accordion>
+  </div>
+</section>
+
 
       {/* Footer */}
-      <footer className="bg-gray-900 text-white py-16">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-            <div>
-              <h3 className="text-2xl font-serif font-black text-green-400 mb-4">PMS Investment Services</h3>
-              <p className="text-gray-400 font-sans mb-4">
-                Empowering your financial future with expertise, transparency, and unwavering trust.
-              </p>
-              <div className="text-sm text-gray-400 font-sans">
-                <p>SEBI Registered Investment Advisor</p>
-                <p>Registration No: INA000012345</p>
-              </div>
-            </div>
-            <div>
-              <h4 className="text-lg font-serif font-bold mb-4">Services</h4>
-              <ul className="space-y-2 text-gray-400 font-sans">
-                <li>
-                  <Link href="/services/portfolio-management" className="hover:text-green-400 transition-colors">
-                    Portfolio Management
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/services/wealth-planning" className="hover:text-green-400 transition-colors">
-                    Wealth Planning
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/services/risk-assessment" className="hover:text-green-400 transition-colors">
-                    Risk Assessment
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/services/tax-optimization" className="hover:text-green-400 transition-colors">
-                    Tax Optimization
-                  </Link>
-                </li>
-              </ul>
-            </div>
-            <div>
-              <h4 className="text-lg font-serif font-bold mb-4">Company</h4>
-              <ul className="space-y-2 text-gray-400 font-sans">
-                <li>
-                  <Link href="/about" className="hover:text-green-400 transition-colors">
-                    About Us
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/about#team" className="hover:text-green-400 transition-colors">
-                    Our Team
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/contact" className="hover:text-green-400 transition-colors">
-                    Careers
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/contact" className="hover:text-green-400 transition-colors">
-                    Contact
-                  </Link>
-                </li>
-              </ul>
-            </div>
-            <div>
-              <h4 className="text-lg font-serif font-bold mb-4">Contact Info</h4>
-              <div className="space-y-2 text-gray-400 font-sans">
-                <p>📧 info@pmsinvestment.com</p>
-                <p>📞 +91 98765 43210</p>
-                <p>📍 Mumbai, Maharashtra</p>
-              </div>
-            </div>
-          </div>
-          <div className="border-t border-gray-800 mt-12 pt-8 text-center">
-            <p className="text-gray-400 font-sans">
-              © 2024 PMS Investment Services. All rights reserved by <a href="https://codescandy.com/" target="_blank">CodesCandy</a>. Distributed by <a href="https://themewagon.com" target="_blank">ThemeWagon</a>.
-            </p>
-          </div>
+      {/* Footer */}
+<footer className="bg-gray-900 text-white py-16">
+  <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+
+      {/* Company Info */}
+      <div>
+        <h3 className="text-2xl font-serif font-black text-green-400 mb-4">
+          M/s Appraisals
+        </h3>
+        <p className="text-gray-400 font-sans mb-4">
+          Providing accurate, reliable, and professional property and asset
+          evaluation services with integrity, expertise, and industry compliance.
+        </p>
+        <div className="text-sm text-gray-400 font-sans">
+          <p>Professional Property & Asset Evaluation Services</p>
+          <p>Trusted by Individuals, Businesses & Government Entities</p>
         </div>
-      </footer>
+      </div>
+
+      {/* Services */}
+      <div>
+        <h4 className="text-lg font-serif font-bold mb-4">Services</h4>
+        <ul className="space-y-2 text-gray-400 font-sans">
+          <li>
+            <Link href="/services/property-evaluation" className="hover:text-green-400 transition-colors">
+              Property Evaluation
+            </Link>
+          </li>
+          <li>
+            <Link href="/services/project-assessment" className="hover:text-green-400 transition-colors">
+              Project Assessment
+            </Link>
+          </li>
+          <li>
+            <Link href="/services/machinery-valuation" className="hover:text-green-400 transition-colors">
+              Machinery Valuation
+            </Link>
+          </li>
+          <li>
+            <Link href="/services/financial-analysis" className="hover:text-green-400 transition-colors">
+              Financial & Risk Analysis
+            </Link>
+          </li>
+        </ul>
+      </div>
+
+      {/* Company */}
+      <div>
+        <h4 className="text-lg font-serif font-bold mb-4">Company</h4>
+        <ul className="space-y-2 text-gray-400 font-sans">
+          <li>
+            <Link href="/about" className="hover:text-green-400 transition-colors">
+              About Us
+            </Link>
+          </li>
+          <li>
+            <Link href="/about#mission" className="hover:text-green-400 transition-colors">
+              Mission & Vision
+            </Link>
+          </li>
+          <li>
+            <Link href="/services" className="hover:text-green-400 transition-colors">
+              Our Services
+            </Link>
+          </li>
+          <li>
+            <Link href="/contact" className="hover:text-green-400 transition-colors">
+              Contact Us
+            </Link>
+          </li>
+        </ul>
+      </div>
+
+      {/* Contact Info */}
+      <div>
+        <h4 className="text-lg font-serif font-bold mb-4">Contact Info</h4>
+        <div className="space-y-2 text-gray-400 font-sans">
+          <p>📧 appraisals786@gmail.com</p>
+          <p>📞 042-35709939, 042-35709807</p>
+          <p>📱 0308-4617881</p>
+          <p>
+            📍 Head Office: 1st Floor, Building #99, Block K, Phase 1C, 
+            Near PTCL Office, DHA, Lahore.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    {/* Bottom Bar */}
+    <div className="border-t border-gray-800 mt-12 pt-8 text-center">
+      <p className="text-gray-400 font-sans">
+        © {new Date().getFullYear()} M/s Appraisals. All Rights Reserved.
+      </p>
+    </div>
+  </div>
+</footer>
     </div>
   )
 }

@@ -53,12 +53,12 @@ export default function ContactPage() {
             </p>
             <div className="space-y-4">
               <Link href="/">
-                <Button className="w-full bg-cyan-600 hover:bg-cyan-700 text-white">Return to Homepage</Button>
+                <Button className="w-full bg-green-600 hover:bg-green-700 text-white">Return to Homepage</Button>
               </Link>
               <Button
                 variant="outline"
                 onClick={() => setIsSubmitted(false)}
-                className="w-full border-cyan-600 text-cyan-600 hover:bg-cyan-50"
+                className="w-full border-green-600 text-green-600 hover:bg-green-50"
               >
                 Send Another Message
               </Button>
@@ -78,7 +78,7 @@ export default function ContactPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h1 className="text-5xl md:text-6xl font-serif font-black text-gray-900 mb-6">
-              Get In <span className="text-cyan-600">Touch</span>
+              Get In <span className="text-green-600">Touch</span>
             </h1>
             <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto font-sans">
               Ready to start your investment journey? Our team of experts is here to help you achieve your financial
@@ -94,13 +94,13 @@ export default function ContactPage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
             <Card className="border-0 shadow-lg text-center hover:shadow-xl transition-shadow">
               <CardContent className="pt-8 pb-8">
-                <div className="w-16 h-16 bg-cyan-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <Phone className="h-8 w-8 text-cyan-600" />
+                <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Phone className="h-8 w-8 text-green-600" />
                 </div>
                 <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">Call Us</h3>
                 <p className="text-gray-600 font-sans mb-4">Speak directly with our investment advisors</p>
-                <a href="tel:+919876543210" className="text-cyan-600 hover:text-cyan-700 font-sans font-medium text-lg">
-                  +91 98765 43210
+                <a href="tel:+923084617881" className="text-green-600 hover:text-green-700 font-sans font-medium text-lg">
+                  +92 3084617881
                 </a>
                 <p className="text-sm text-gray-500 font-sans mt-2">Mon-Fri: 9:00 AM - 6:00 PM</p>
               </CardContent>
@@ -115,22 +115,21 @@ export default function ContactPage() {
                 <p className="text-gray-600 font-sans mb-4">Send us your questions anytime</p>
                 <a
                   href="mailto:info@pmsinvestment.com"
-                  className="text-cyan-600 hover:text-cyan-700 font-sans font-medium"
+                  className="text-green-600 hover:text-green-700 font-sans font-medium"
                 >
-                  info@pmsinvestment.com
-                </a>
+                appraisals786@gmail.com                </a>
                 <p className="text-sm text-gray-500 font-sans mt-2">We respond within 24 hours</p>
               </CardContent>
             </Card>
 
             <Card className="border-0 shadow-lg text-center hover:shadow-xl transition-shadow">
               <CardContent className="pt-8 pb-8">
-                <div className="w-16 h-16 bg-cyan-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <Calendar className="h-8 w-8 text-cyan-600" />
+                <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Calendar className="h-8 w-8 text-green-600" />
                 </div>
                 <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">Schedule Meeting</h3>
                 <p className="text-gray-600 font-sans mb-4">Book a consultation at your convenience</p>
-                <Button className="bg-cyan-600 hover:bg-cyan-700 text-white">
+                <Button className="bg-green-600 hover:bg-green-700 text-white">
                   Book Consultation
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Button>
@@ -149,7 +148,7 @@ export default function ContactPage() {
               <Card className="border-0 shadow-xl">
                 <CardHeader>
                   <CardTitle className="text-2xl font-serif font-bold text-gray-900 flex items-center">
-                    <MessageSquare className="h-6 w-6 text-cyan-600 mr-3" />
+                    <MessageSquare className="h-6 w-6 text-green-600 mr-3" />
                     Send Us a Message
                   </CardTitle>
                   <p className="text-gray-600 font-sans">
@@ -169,7 +168,7 @@ export default function ContactPage() {
                           required
                           value={formData.firstName}
                           onChange={(e) => handleInputChange("firstName", e.target.value)}
-                          className="w-full px-3 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-cyan-500 focus:border-cyan-500 font-sans"
+                          className="w-full px-3 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-green-500 focus:border-green-500 font-sans"
                           placeholder="Your first name"
                         />
                       </div>
@@ -184,7 +183,7 @@ export default function ContactPage() {
                           required
                           value={formData.lastName}
                           onChange={(e) => handleInputChange("lastName", e.target.value)}
-                          className="w-full px-3 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-cyan-500 focus:border-cyan-500 font-sans"
+                          className="w-full px-3 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-green-500 focus:border-green-500 font-sans"
                           placeholder="Your last name"
                         />
                       </div>
@@ -201,7 +200,7 @@ export default function ContactPage() {
                           required
                           value={formData.email}
                           onChange={(e) => handleInputChange("email", e.target.value)}
-                          className="w-full px-3 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-cyan-500 focus:border-cyan-500 font-sans"
+                          className="w-full px-3 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-green-500 focus:border-green-500 font-sans"
                           placeholder="your.email@example.com"
                         />
                       </div>
@@ -216,7 +215,7 @@ export default function ContactPage() {
                           required
                           value={formData.phone}
                           onChange={(e) => handleInputChange("phone", e.target.value)}
-                          className="w-full px-3 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-cyan-500 focus:border-cyan-500 font-sans"
+                          className="w-full px-3 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-green-500 focus:border-green-500 font-sans"
                           placeholder="+91 98765 43210"
                         />
                       </div>
@@ -227,7 +226,7 @@ export default function ContactPage() {
                         Subject *
                       </Label>
                       <Select onValueChange={(value) => handleInputChange("subject", value)}>
-                        <SelectTrigger className="w-full px-3 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-cyan-500 focus:border-cyan-500 font-sans">
+                        <SelectTrigger className="w-full px-3 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-green-500 focus:border-green-500 font-sans">
                           <SelectValue placeholder="Select a subject" />
                         </SelectTrigger>
                         <SelectContent>
@@ -246,7 +245,7 @@ export default function ContactPage() {
                         Investment Amount Range
                       </Label>
                       <Select onValueChange={(value) => handleInputChange("investmentAmount", value)}>
-                        <SelectTrigger className="w-full px-3 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-cyan-500 focus:border-cyan-500 font-sans">
+                        <SelectTrigger className="w-full px-3 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-green-500 focus:border-green-500 font-sans">
                           <SelectValue placeholder="Select investment range (optional)" />
                         </SelectTrigger>
                         <SelectContent>
@@ -264,7 +263,7 @@ export default function ContactPage() {
                         Preferred Contact Method
                       </Label>
                       <Select onValueChange={(value) => handleInputChange("preferredContact", value)}>
-                        <SelectTrigger className="w-full px-3 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-cyan-500 focus:border-cyan-500 font-sans">
+                        <SelectTrigger className="w-full px-3 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-green-500 focus:border-green-500 font-sans">
                           <SelectValue placeholder="How would you like us to contact you?" />
                         </SelectTrigger>
                         <SelectContent>
@@ -286,12 +285,12 @@ export default function ContactPage() {
                         rows={5}
                         value={formData.message}
                         onChange={(e) => handleInputChange("message", e.target.value)}
-                        className="w-full px-3 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-cyan-500 focus:border-cyan-500 font-sans resize-none"
+                        className="w-full px-3 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-green-500 focus:border-green-500 font-sans resize-none"
                         placeholder="Tell us about your investment goals, questions, or how we can help you..."
                       />
                     </div>
 
-                    <Button type="submit" className="w-full bg-cyan-600 hover:bg-cyan-700 text-white py-3 font-sans">
+                    <Button type="submit" className="w-full bg-green-600 hover:bg-green-700 text-white py-3 font-sans">
                       Send Message
                       <Send className="ml-2 h-4 w-4" />
                     </Button>
@@ -309,25 +308,24 @@ export default function ContactPage() {
                 <Card className="border-0 shadow-lg mb-6">
                   <CardContent className="p-6">
                     <div className="flex items-start space-x-4">
-                      <div className="w-12 h-12 bg-cyan-100 rounded-full flex items-center justify-center flex-shrink-0">
-                        <MapPin className="h-6 w-6 text-cyan-600" />
+                      <div className="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0">
+                        <MapPin className="h-6 w-6 text-green-600" />
                       </div>
                       <div className="flex-1">
-                        <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">Mumbai Head Office</h3>
+                        <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">Head Office</h3>
                         <div className="space-y-2 text-gray-600 font-sans">
                           <p className="flex items-start">
                             <MapPin className="h-4 w-4 text-gray-400 mr-2 mt-1 flex-shrink-0" />
-                            15th Floor, Nariman Point,
-                            <br />
-                            Mumbai, Maharashtra 400021
+                               1st Floor, Building #99, Block K, Phase 1C, Near PTCL Office, DHA, Lahore.
+                          <br />
                           </p>
                           <p className="flex items-center">
                             <Phone className="h-4 w-4 text-gray-400 mr-2" />
-                            +91 98765 43210
+                             042-35709939, 35709807
                           </p>
                           <p className="flex items-center">
                             <Mail className="h-4 w-4 text-gray-400 mr-2" />
-                            mumbai@pmsinvestment.com
+                           appraisals786@gmail.com
                           </p>
                           <p className="flex items-center">
                             <Clock className="h-4 w-4 text-gray-400 mr-2" />
@@ -340,7 +338,7 @@ export default function ContactPage() {
                 </Card>
 
                 {/* Delhi Office */}
-                <Card className="border-0 shadow-lg mb-6">
+                {/* <Card className="border-0 shadow-lg mb-6">
                   <CardContent className="p-6">
                     <div className="flex items-start space-x-4">
                       <div className="w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center flex-shrink-0">
@@ -371,48 +369,17 @@ export default function ContactPage() {
                       </div>
                     </div>
                   </CardContent>
-                </Card>
+                </Card> */}
 
                 {/* Bangalore Office */}
-                <Card className="border-0 shadow-lg">
-                  <CardContent className="p-6">
-                    <div className="flex items-start space-x-4">
-                      <div className="w-12 h-12 bg-cyan-100 rounded-full flex items-center justify-center flex-shrink-0">
-                        <MapPin className="h-6 w-6 text-cyan-600" />
-                      </div>
-                      <div className="flex-1">
-                        <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">Bangalore Branch</h3>
-                        <div className="space-y-2 text-gray-600 font-sans">
-                          <p className="flex items-start">
-                            <MapPin className="h-4 w-4 text-gray-400 mr-2 mt-1 flex-shrink-0" />
-                            12th Floor, UB City Mall,
-                            <br />
-                            Bangalore, Karnataka 560001
-                          </p>
-                          <p className="flex items-center">
-                            <Phone className="h-4 w-4 text-gray-400 mr-2" />
-                            +91 98765 43212
-                          </p>
-                          <p className="flex items-center">
-                            <Mail className="h-4 w-4 text-gray-400 mr-2" />
-                            bangalore@pmsinvestment.com
-                          </p>
-                          <p className="flex items-center">
-                            <Clock className="h-4 w-4 text-gray-400 mr-2" />
-                            Mon-Fri: 9:00 AM - 6:00 PM
-                          </p>
-                        </div>
-                      </div>
-                    </div>
-                  </CardContent>
-                </Card>
+                
               </div>
 
               {/* Additional Contact Info */}
-              <Card className="border-0 shadow-lg bg-cyan-50">
+              {/* <Card className="border-0 shadow-lg bg-green-50">
                 <CardContent className="p-6">
                   <h3 className="text-xl font-serif font-bold text-gray-900 mb-4 flex items-center">
-                    <Users className="h-6 w-6 text-cyan-600 mr-3" />
+                    <Users className="h-6 w-6 text-green-600 mr-3" />
                     Need Immediate Assistance?
                   </h3>
                   <div className="space-y-3 text-gray-700 font-sans">
@@ -427,116 +394,112 @@ export default function ContactPage() {
                     </p>
                   </div>
                 </CardContent>
-              </Card>
+              </Card> */}
             </div>
           </div>
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="py-20 bg-cyan-600">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-4xl font-serif font-black text-white mb-4">Ready to Start Your Investment Journey?</h2>
-          <p className="text-xl text-cyan-100 mb-8 font-sans">
-            Schedule a free consultation with our investment experts and discover how we can help you achieve your
-            financial goals.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="bg-white text-cyan-600 hover:bg-gray-100 px-8 py-4 text-lg font-sans">
-              Schedule Free Consultation
-              <Calendar className="ml-2 h-5 w-5" />
-            </Button>
-            <Button
-              size="lg"
-              variant="outline"
-              className="border-white text-white hover:bg-white hover:text-cyan-600 px-8 py-4 text-lg font-sans bg-transparent"
-            >
-              Download Investment Guide
-            </Button>
-          </div>
-        </div>
-      </section>
+      
 
       {/* Footer */}
-      <footer className="bg-gray-900 text-white py-16">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-            <div>
-              <h3 className="text-2xl font-serif font-black text-cyan-400 mb-4">PMS Investment Services</h3>
-              <p className="text-gray-400 font-sans mb-4">
-                Empowering your financial future with expertise, transparency, and unwavering trust.
-              </p>
-              <div className="text-sm text-gray-400 font-sans">
-                <p>SEBI Registered Investment Advisor</p>
-                <p>Registration No: INA000012345</p>
-              </div>
-            </div>
-            <div>
-              <h4 className="text-lg font-serif font-bold mb-4">Services</h4>
-              <ul className="space-y-2 text-gray-400 font-sans">
-                <li>
-                  <Link href="/services/portfolio-management" className="hover:text-cyan-400 transition-colors">
-                    Portfolio Management
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/services/wealth-planning" className="hover:text-cyan-400 transition-colors">
-                    Wealth Planning
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/services/risk-assessment" className="hover:text-cyan-400 transition-colors">
-                    Risk Assessment
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/services/tax-optimization" className="hover:text-cyan-400 transition-colors">
-                    Tax Optimization
-                  </Link>
-                </li>
-              </ul>
-            </div>
-            <div>
-              <h4 className="text-lg font-serif font-bold mb-4">Company</h4>
-              <ul className="space-y-2 text-gray-400 font-sans">
-                <li>
-                  <Link href="/about" className="hover:text-cyan-400 transition-colors">
-                    About Us
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/about#team" className="hover:text-cyan-400 transition-colors">
-                    Our Team
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/contact" className="hover:text-cyan-400 transition-colors">
-                    Careers
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/contact" className="hover:text-cyan-400 transition-colors">
-                    Contact
-                  </Link>
-                </li>
-              </ul>
-            </div>
-            <div>
-              <h4 className="text-lg font-serif font-bold mb-4">Contact Info</h4>
-              <div className="space-y-2 text-gray-400 font-sans">
-                <p>📧 info@pmsinvestment.com</p>
-                <p>📞 +91 98765 43210</p>
-                <p>📍 Mumbai, Maharashtra</p>
-              </div>
-            </div>
-          </div>
-          <div className="border-t border-gray-800 mt-12 pt-8 text-center">
-            <p className="text-gray-400 font-sans">
-              © 2024 PMS Investment Services. All rights reserved by <a href="https://codescandy.com/" target="_blank">CodesCandy</a>. Distributed by <a href="https://themewagon.com" target="_blank">ThemeWagon</a>.
-            </p>
-          </div>
+<footer className="bg-gray-900 text-white py-16">
+  <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+
+      {/* Company Info */}
+      <div>
+        <h3 className="text-2xl font-serif font-black text-green-400 mb-4">
+          M/s Appraisals
+        </h3>
+        <p className="text-gray-400 font-sans mb-4">
+          Providing accurate, reliable, and professional property and asset
+          evaluation services with integrity, expertise, and industry compliance.
+        </p>
+        <div className="text-sm text-gray-400 font-sans">
+          <p>Professional Property & Asset Evaluation Services</p>
+          <p>Trusted by Individuals, Businesses & Government Entities</p>
         </div>
-      </footer>
+      </div>
+
+      {/* Services */}
+      <div>
+        <h4 className="text-lg font-serif font-bold mb-4">Services</h4>
+        <ul className="space-y-2 text-gray-400 font-sans">
+          <li>
+            <Link href="/services/property-evaluation" className="hover:text-green-400 transition-colors">
+              Property Evaluation
+            </Link>
+          </li>
+          <li>
+            <Link href="/services/project-assessment" className="hover:text-green-400 transition-colors">
+              Project Assessment
+            </Link>
+          </li>
+          <li>
+            <Link href="/services/machinery-valuation" className="hover:text-green-400 transition-colors">
+              Machinery Valuation
+            </Link>
+          </li>
+          <li>
+            <Link href="/services/financial-analysis" className="hover:text-green-400 transition-colors">
+              Financial & Risk Analysis
+            </Link>
+          </li>
+        </ul>
+      </div>
+
+      {/* Company */}
+      <div>
+        <h4 className="text-lg font-serif font-bold mb-4">Company</h4>
+        <ul className="space-y-2 text-gray-400 font-sans">
+          <li>
+            <Link href="/about" className="hover:text-green-400 transition-colors">
+              About Us
+            </Link>
+          </li>
+          <li>
+            <Link href="/about#mission" className="hover:text-green-400 transition-colors">
+              Mission & Vision
+            </Link>
+          </li>
+          <li>
+            <Link href="/services" className="hover:text-green-400 transition-colors">
+              Our Services
+            </Link>
+          </li>
+          <li>
+            <Link href="/contact" className="hover:text-green-400 transition-colors">
+              Contact Us
+            </Link>
+          </li>
+        </ul>
+      </div>
+
+      {/* Contact Info */}
+      <div>
+        <h4 className="text-lg font-serif font-bold mb-4">Contact Info</h4>
+        <div className="space-y-2 text-gray-400 font-sans">
+          <p>📧 appraisals786@gmail.com</p>
+          <p>📞 042-35709939, 042-35709807</p>
+          <p>📱 0308-4617881</p>
+          <p>
+            📍 Head Office: 1st Floor, Building #99, Block K, Phase 1C, 
+            Near PTCL Office, DHA, Lahore.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    {/* Bottom Bar */}
+    <div className="border-t border-gray-800 mt-12 pt-8 text-center">
+      <p className="text-gray-400 font-sans">
+        © {new Date().getFullYear()} M/s Appraisals. All Rights Reserved.
+      </p>
+    </div>
+  </div>
+</footer>
     </div>
   )
 }

@@ -19,7 +19,7 @@ export default function Navigation() {
               </Link>
             </div>
             <div className="hidden md:block ml-10">
-              <div className="flex items-baseline space-x-8">
+              <div className="flex items-baseline space-x-16">
                 <Link
                   href="/about"
                   className="text-gray-600 hover:text-green-700 px-3 py-2 text-sm font-medium transition-colors"
@@ -60,9 +60,9 @@ export default function Navigation() {
                 Schedule Consultation
               </Button>
             </Link>
-            <Link href="/login">
+            {/* <Link href="/login">
               <Button className="bg-green-700 hover:bg-green-700 text-white">Login</Button>
-            </Link>
+            </Link> */}
           </div>
 
           {/* Mobile menu button */}
@@ -122,9 +122,9 @@ export default function Navigation() {
               <Link href="/consultation" className="block px-3 py-2" onClick={() => setIsMenuOpen(false)}>
                 <Button className="w-full bg-green-700 hover:bg-green-700 text-white mb-2">Schedule Consultation</Button>
               </Link>
-              <Link href="/login" className="block px-3 py-2" onClick={() => setIsMenuOpen(false)}>
+              {/* <Link href="/login" className="block px-3 py-2" onClick={() => setIsMenuOpen(false)}>
                 <Button className="w-full bg-gray-600 hover:bg-gray-700 text-white">Login</Button>
-              </Link>
+              </Link> */}
             </div>
           </div>
         )}

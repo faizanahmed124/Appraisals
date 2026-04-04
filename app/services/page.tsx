@@ -28,7 +28,7 @@ export default function ServicesPage() {
     title: "Plant & Machinery Valuation",
     description: "Comprehensive evaluation of plant and machinery assets for investment and financing purposes.",
     icon: Target,
-    color: "amber",
+    color: "green",
     features: [
       "Industrial Machinery Valuation",
       "Manufacturing Equipment Assessment",
@@ -64,7 +64,7 @@ export default function ServicesPage() {
     title: "Asset Valuation",
     description: "Accurate valuation of fixed and intangible assets for reporting, financing, and strategic decisions.",
     icon: Calculator,
-    color: "amber",
+    color: "green",
     features: [
       "Fixed Asset Valuation",
       "Inventory / Stock Valuation",
@@ -98,7 +98,7 @@ export default function ServicesPage() {
     title: "Insurance Valuation Services",
     description: "Specialized valuations supporting insurance coverage decisions, claims verification, and risk assessment.",
     icon: Target,
-    color: "amber",
+    color: "green",
     features: [
       "Insurance Coverage Valuation",
       "Replacement Cost Assessment",
@@ -129,7 +129,7 @@ export default function ServicesPage() {
     title: "Specialized Valuation Services",
     description: "Niche valuations for complex sectors including construction, energy, mining, hospitality, and logistics.",
     icon: Calculator,
-    color: "amber",
+    color: "green",
     features: [
       "Project Valuation (Construction & Infrastructure)",
       "Mining & Natural Resources Valuation",
@@ -160,7 +160,7 @@ export default function ServicesPage() {
     title: "Due Diligence Services",
     description: "Independent pre-investment and asset verification services to identify risks before commitment.",
     icon: Target,
-    color: "amber",
+    color: "green",
     features: [
       "Pre-Investment Due Diligence",
       "Asset Verification & Inspection",
@@ -175,7 +175,7 @@ export default function ServicesPage() {
     title: "Technology & Digital Asset Valuation",
     description: "Specialized valuations for technology and digital assets.",
     icon: Target,
-    color: "amber",
+    color: "green",
     features: [
       "Data & Analytics Assets Valuation",
       "Machinery Assets Valuation",
@@ -190,7 +190,7 @@ export default function ServicesPage() {
     title: "Infrastructure & Public Sector Valuation",
     description: "Specialized valuations for infrastructure and public sector assets.",
     icon: Target,
-    color: "amber",
+    color: "green",
     features: [
       "Public-Private Partnership (PPP) Valuation",
       "Government Asset Valuation",
@@ -227,9 +227,9 @@ export default function ServicesPage() {
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 ">
             {services.map((service) => {
               const IconComponent = service.icon
-              const bgColor = service.color === "green" ? "bg-green-100" : "bg-amber-100"
-              const textColor = service.color === "green" ? "text-green-600" : "text-amber-600"
-              const borderColor = service.color === "green" ? "border-green-600" : "border-amber-600"
+              const bgColor = service.color === "green" ? "bg-green-100" : "bg-green-100"
+              const textColor = service.color === "green" ? "text-green-600" : "text-green-600"
+              const borderColor = service.color === "green" ? "border-green-600" : "border-green-600"
 
               return (
                 <Card key={service.slug} className="border-1 border-green-400 shadow-xl hover:shadow-2xl transition-shadow">
@@ -280,7 +280,7 @@ export default function ServicesPage() {
       </section>
 
       {/* Why Choose Our Services */}
-      <section className="py-20 bg-gray-50">
+      <section className="py-20 bg-gray-50 ">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-serif font-black text-gray-900 mb-4">Why Choose Our Services?</h2>
@@ -289,32 +289,32 @@ export default function ServicesPage() {
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <Card className="border-0 shadow-lg text-center">
+            <Card className="border-2 border-green-500 shadow-lg text-center">
               <CardContent className="pt-8 pb-8">
                 <TrendingUp className="h-16 w-16 text-green-600 mx-auto mb-4" />
-                <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">Proven Track Record</h3>
+                <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">Expert Team & Specialized Professionals</h3>
                 <p className="text-gray-600 font-sans">
-                  Over 20 years of consistent outperformance with average annual returns of 15.2%
+                  Our evaluations are conducted by highly qualified civil, mechanical, and electrical engineers with deep industry knowledge and practical experience.
                 </p>
               </CardContent>
             </Card>
 
-            <Card className="border-0 shadow-lg text-center">
+            <Card className=" border-2 border-green-500 shadow-lg text-center">
               <CardContent className="pt-8 pb-8">
-                <Users className="h-16 w-16 text-amber-600 mx-auto mb-4" />
-                <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">Personalized Approach</h3>
+                <Users className="h-16 w-16 text-green-600 mx-auto mb-4" />
+                <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">Accuracy, Transparency & Compliance</h3>
                 <p className="text-gray-600 font-sans">
-                  Dedicated relationship managers and customized strategies for each client's unique needs
+                  We follow strict professional standards, industry regulations, and ethical practices to ensure reliable and transparent appraisal reports.
                 </p>
               </CardContent>
             </Card>
 
-            <Card className="border-0 shadow-lg text-center">
+            <Card className="border-2 border-green-500 shadow-lg text-center">
               <CardContent className="pt-8 pb-8">
                 <Shield className="h-16 w-16 text-green-600 mx-auto mb-4" />
-                <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">Regulatory Compliance</h3>
+                <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">Technology-Driven & Client-Focused Approach</h3>
                 <p className="text-gray-600 font-sans">
-                  SEBI registered and fully compliant with all regulatory requirements for your peace of mind
+                  By integrating modern appraisal tools and market analytics, we deliver efficient, data-driven evaluations tailored to client needs.
                 </p>
               </CardContent>
             </Card>
@@ -336,150 +336,144 @@ export default function ServicesPage() {
               <div className="w-16 h-16 bg-green-600 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-serif font-black">
                 1
               </div>
-              <h3 className="text-lg font-serif font-bold text-gray-900 mb-2">Discovery</h3>
+              <h3 className="text-lg font-serif font-bold text-gray-900 mb-2">Initial Consultation</h3>
               <p className="text-gray-600 font-sans">
-                Understand your financial goals, risk tolerance, and investment preferences through detailed
-                consultation.
+               Understanding client objectives, asset details, and evaluation scope to define a clear assessment strategy.
               </p>
             </div>
             <div className="text-center">
               <div className="w-16 h-16 bg-green-600 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-serif font-black">
                 2
               </div>
-              <h3 className="text-lg font-serif font-bold text-gray-900 mb-2">Strategy</h3>
+              <h3 className="text-lg font-serif font-bold text-gray-900 mb-2">Data Collection & Site Inspection
+</h3>
               <p className="text-gray-600 font-sans">
-                Develop a customized investment strategy and financial plan tailored to your specific needs.
+                Conducting physical inspections, gathering technical data, market information, and relevant documentation.
               </p>
             </div>
             <div className="text-center">
               <div className="w-16 h-16 bg-green-600 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-serif font-black">
                 3
               </div>
-              <h3 className="text-lg font-serif font-bold text-gray-900 mb-2">Implementation</h3>
+              <h3 className="text-lg font-serif font-bold text-gray-900 mb-2">Technical Evaluation & Market Analysis</h3>
               <p className="text-gray-600 font-sans">
-                Execute the strategy with careful attention to timing, allocation, and risk management.
+                EPerforming detailed valuation using comparative analysis, depreciation assessment, financial review, and market trend evaluation.
               </p>
             </div>
             <div className="text-center">
               <div className="w-16 h-16 bg-green-600 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-serif font-black">
                 4
               </div>
-              <h3 className="text-lg font-serif font-bold text-gray-900 mb-2">Monitoring</h3>
+              <h3 className="text-lg font-serif font-bold text-gray-900 mb-2">Comprehensive Reporting & Recommendations</h3>
               <p className="text-gray-600 font-sans">
-                Continuous monitoring, regular reviews, and adjustments to ensure optimal performance.
+                Delivering a clear, structured report with valuation results, risk analysis, and strategic recommendations for asset optimization.
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="py-20 bg-green-600">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-4xl font-serif font-black text-white mb-4">Ready to Get Started?</h2>
-          <p className="text-xl text-green-100 mb-8 font-sans">
-            Schedule a consultation to discuss which services are right for your investment goals.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/consultation">
-              <Button size="lg" className="bg-white text-green-600 hover:bg-gray-100 px-8 py-4 text-lg font-sans">
-                Schedule Consultation
-                <ArrowRight className="ml-2 h-5 w-5" />
-              </Button>
-            </Link>
-            <Link href="/pricing">
-              <Button
-                size="lg"
-                variant="outline"
-                className="border-white text-white hover:bg-white hover:text-green-600 px-8 py-4 text-lg font-sans bg-transparent"
-              >
-                View Pricing
-              </Button>
-            </Link>
-          </div>
-        </div>
-      </section>
+     
 
       {/* Footer */}
-      <footer className="bg-gray-900 text-white py-16">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-            <div>
-              <h3 className="text-2xl font-serif font-black text-green-400 mb-4">PMS Investment Services</h3>
-              <p className="text-gray-400 font-sans mb-4">
-                Empowering your financial future with expertise, transparency, and unwavering trust.
-              </p>
-              <div className="text-sm text-gray-400 font-sans">
-                <p>SEBI Registered Investment Advisor</p>
-                <p>Registration No: INA000012345</p>
-              </div>
-            </div>
-            <div>
-              <h4 className="text-lg font-serif font-bold mb-4">Services</h4>
-              <ul className="space-y-2 text-gray-400 font-sans">
-                <li>
-                  <Link href="/services/portfolio-management" className="hover:text-green-400 transition-colors">
-                    Portfolio Management
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/services/wealth-planning" className="hover:text-green-400 transition-colors">
-                    Wealth Planning
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/services/risk-assessment" className="hover:text-green-400 transition-colors">
-                    Risk Assessment
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/services/tax-optimization" className="hover:text-green-400 transition-colors">
-                    Tax Optimization
-                  </Link>
-                </li>
-              </ul>
-            </div>
-            <div>
-              <h4 className="text-lg font-serif font-bold mb-4">Company</h4>
-              <ul className="space-y-2 text-gray-400 font-sans">
-                <li>
-                  <Link href="/about" className="hover:text-green-400 transition-colors">
-                    About Us
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/about#team" className="hover:text-green-400 transition-colors">
-                    Our Team
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/contact" className="hover:text-green-400 transition-colors">
-                    Careers
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/contact" className="hover:text-green-400 transition-colors">
-                    Contact
-                  </Link>
-                </li>
-              </ul>
-            </div>
-            <div>
-              <h4 className="text-lg font-serif font-bold mb-4">Contact Info</h4>
-              <div className="space-y-2 text-gray-400 font-sans">
-                <p>📧 info@pmsinvestment.com</p>
-                <p>📞 +91 98765 43210</p>
-                <p>📍 Mumbai, Maharashtra</p>
-              </div>
-            </div>
-          </div>
-          <div className="border-t border-gray-800 mt-12 pt-8 text-center">
-            <p className="text-gray-400 font-sans">
-              © 2024 PMS Investment Services. All rights reserved by <a href="https://codescandy.com/" target="_blank">CodesCandy</a>. Distributed by <a href="https://themewagon.com" target="_blank">ThemeWagon</a>.
-            </p>
-          </div>
+     {/* Footer */}
+<footer className="bg-gray-900 text-white py-16">
+  <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+
+      {/* Company Info */}
+      <div>
+        <h3 className="text-2xl font-serif font-black text-green-400 mb-4">
+          M/s Appraisals
+        </h3>
+        <p className="text-gray-400 font-sans mb-4">
+          Providing accurate, reliable, and professional property and asset
+          evaluation services with integrity, expertise, and industry compliance.
+        </p>
+        <div className="text-sm text-gray-400 font-sans">
+          <p>Professional Property & Asset Evaluation Services</p>
+          <p>Trusted by Individuals, Businesses & Government Entities</p>
         </div>
-      </footer>
+      </div>
+
+      {/* Services */}
+      <div>
+        <h4 className="text-lg font-serif font-bold mb-4">Services</h4>
+        <ul className="space-y-2 text-gray-400 font-sans">
+          <li>
+            <Link href="/services/property-evaluation" className="hover:text-green-400 transition-colors">
+              Property Evaluation
+            </Link>
+          </li>
+          <li>
+            <Link href="/services/project-assessment" className="hover:text-green-400 transition-colors">
+              Project Assessment
+            </Link>
+          </li>
+          <li>
+            <Link href="/services/machinery-valuation" className="hover:text-green-400 transition-colors">
+              Machinery Valuation
+            </Link>
+          </li>
+          <li>
+            <Link href="/services/financial-analysis" className="hover:text-green-400 transition-colors">
+              Financial & Risk Analysis
+            </Link>
+          </li>
+        </ul>
+      </div>
+
+      {/* Company */}
+      <div>
+        <h4 className="text-lg font-serif font-bold mb-4">Company</h4>
+        <ul className="space-y-2 text-gray-400 font-sans">
+          <li>
+            <Link href="/about" className="hover:text-green-400 transition-colors">
+              About Us
+            </Link>
+          </li>
+          <li>
+            <Link href="/about#mission" className="hover:text-green-400 transition-colors">
+              Mission & Vision
+            </Link>
+          </li>
+          <li>
+            <Link href="/services" className="hover:text-green-400 transition-colors">
+              Our Services
+            </Link>
+          </li>
+          <li>
+            <Link href="/contact" className="hover:text-green-400 transition-colors">
+              Contact Us
+            </Link>
+          </li>
+        </ul>
+      </div>
+
+      {/* Contact Info */}
+      <div>
+        <h4 className="text-lg font-serif font-bold mb-4">Contact Info</h4>
+        <div className="space-y-2 text-gray-400 font-sans">
+          <p>📧 appraisals786@gmail.com</p>
+          <p>📞 042-35709939, 042-35709807</p>
+          <p>📱 0308-4617881</p>
+          <p>
+            📍 Head Office: 1st Floor, Building #99, Block K, Phase 1C, 
+            Near PTCL Office, DHA, Lahore.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    {/* Bottom Bar */}
+    <div className="border-t border-gray-800 mt-12 pt-8 text-center">
+      <p className="text-gray-400 font-sans">
+        © {new Date().getFullYear()} M/s Appraisals. All Rights Reserved.
+      </p>
+    </div>
+  </div>
+</footer>
     </div>
   )
 }
