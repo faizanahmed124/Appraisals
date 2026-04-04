@@ -354,7 +354,7 @@ export default function HomePage() {
               <CardContent className="pt-6">
                 <div className="flex items-center mb-4">
                   {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="h-5 w-5 text-amber-500 fill-current"l />
+                    <Star key={i} className="h-5 w-5 text-amber-500 fill-current" />
                   ))}
                 </div>
                 <p className="text-gray-600 font-sans mb-4 italic">
