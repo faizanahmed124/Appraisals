@@ -114,7 +114,7 @@ export default function ContactPage() {
                 <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">Email Us</h3>
                 <p className="text-gray-600 font-sans mb-4">Send us your questions anytime</p>
                 <a
-                  href="mailto:info@pmsinvestment.com"
+                  href="appraisals786@gmail.com"
                   className="text-green-600 hover:text-green-700 font-sans font-medium"
                 >
                 appraisals786@gmail.com                </a>
