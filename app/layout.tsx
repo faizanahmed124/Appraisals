@@ -18,7 +18,7 @@ const openSans = Open_Sans({
 })
 
 export const metadata: Metadata = {
-  title: "PMS Investment Services - Empowering Your Financial Future",
+  title: "Appraisals",
   description:
     "Tailored investment strategies for discerning investors. Professional portfolio management services with expertise and trust.",
   generator: "v0.app",
