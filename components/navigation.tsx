@@ -11,11 +11,12 @@ export default function Navigation() {
   return (
     <nav className="bg-white border-b border-gray-200 sticky top-0 z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-16">
+        <div className="flex justify-between items-center h-22">
           <div className="flex items-center">
             <div className="flex-shrink-0">
-              <Link href="/" className="text-3xl font-serif font-black text-green-700">
-                APPRAISALS
+              <Link href="/" className="text-3xl font-serif font-black text-green-700 flex items-center ">
+               <img src="/images/logo.png" alt="Company Logo"  className="h-20 "/>
+                <h2> Appraisals</h2>
               </Link>
             </div>
             <div className="hidden md:block ml-10">
