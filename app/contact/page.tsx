@@ -117,7 +117,7 @@ export default function ContactPage() {
                   href="mailto:appraisals786@gmail.com"
                   className="text-green-600 hover:text-green-700 font-sans font-medium"
                 >
-                appraisals786@gmail.com                </a>
+                  appraisals786@gmail.com                </a>
                 <p className="text-sm text-gray-500 font-sans mt-2">We respond within 24 hours</p>
               </CardContent>
             </Card>
@@ -304,7 +304,7 @@ export default function ContactPage() {
               <div>
                 <h2 className="text-3xl font-serif font-black text-gray-900 mb-8">Our Offices</h2>
 
-                {/* Mumbai Office */}
+                {/* Main Office */}
                 <Card className="border-0 shadow-lg mb-6">
                   <CardContent className="p-6">
                     <div className="flex items-start space-x-4">
@@ -316,16 +316,16 @@ export default function ContactPage() {
                         <div className="space-y-2 text-gray-600 font-sans">
                           <p className="flex items-start">
                             <MapPin className="h-4 w-4 text-gray-400 mr-2 mt-1 flex-shrink-0" />
-                               1st Floor, Building #99, Block K, Phase 1C, Near PTCL Office, DHA, Lahore.
-                          <br />
+                            1st Floor, Building #99, Block K, Phase 1C, Near PTCL Office, DHA, Lahore.
+                            <br />
                           </p>
                           <p className="flex items-center">
                             <Phone className="h-4 w-4 text-gray-400 mr-2" />
-                             042-35709939, 35709807
+                            042-35709939, 35709807
                           </p>
                           <p className="flex items-center">
                             <Mail className="h-4 w-4 text-gray-400 mr-2" />
-                           appraisals786@gmail.com
+                            appraisals786@gmail.com
                           </p>
                           <p className="flex items-center">
                             <Clock className="h-4 w-4 text-gray-400 mr-2" />
@@ -337,169 +337,269 @@ export default function ContactPage() {
                   </CardContent>
                 </Card>
 
-                {/* Delhi Office */}
-                {/* <Card className="border-0 shadow-lg mb-6">
+                {/* Rwalpindi Islamabad Locations */}'
+                <Card className="border-0 shadow-lg mb-6">
                   <CardContent className="p-6">
                     <div className="flex items-start space-x-4">
-                      <div className="w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center flex-shrink-0">
-                        <MapPin className="h-6 w-6 text-amber-600" />
+                      <div className="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0">
+                        <MapPin className="h-6 w-6 text-green-600" />
                       </div>
                       <div className="flex-1">
-                        <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">Delhi Branch</h3>
-                        <div className="space-y-2 text-gray-600 font-sans">
+                        <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">Rawalpindi Islamabad Branch</h3>
+                        <br />                     <div className="space-y-2 text-gray-600 font-sans">
                           <p className="flex items-start">
                             <MapPin className="h-4 w-4 text-gray-400 mr-2 mt-1 flex-shrink-0" />
-                            8th Floor, Connaught Place,
+                            Flat No. 03, 2nd Floor, Chaudhary
+                            Plaza, Mareer Hassan Chowk, Near
+                            Quetta Bolan Cafe, Rawalpindi.
                             <br />
-                            New Delhi, Delhi 110001
                           </p>
                           <p className="flex items-center">
                             <Phone className="h-4 w-4 text-gray-400 mr-2" />
-                            +91 98765 43211
+                            Branch Manager, <br /> Mr. Asad Rehman  0308-7575848
                           </p>
                           <p className="flex items-center">
                             <Mail className="h-4 w-4 text-gray-400 mr-2" />
-                            delhi@pmsinvestment.com
+                            appraisals786@gmail.com
                           </p>
                           <p className="flex items-center">
                             <Clock className="h-4 w-4 text-gray-400 mr-2" />
-                            Mon-Fri: 9:30 AM - 6:30 PM
+                            Mon-Fri: 9:00 AM - 6:00 PM
                           </p>
                         </div>
                       </div>
                     </div>
                   </CardContent>
-                </Card> */}
+                </Card>
 
-                {/* Bangalore Office */}
+
+                {/* Faisalabad Locations */}
+
+                <Card className="border-0 shadow-lg mb-6">
+                  <CardContent className="p-6">
+                    <div className="flex items-start space-x-4">
+                      <div className="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0">
+                        <MapPin className="h-6 w-6 text-green-600" />
+                      </div>
+                      <div className="flex-1">
+                        <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">Faisalabad Branch</h3>
+                        <br />                     <div className="space-y-2 text-gray-600 font-sans">
+                          <p className="flex items-start">
+                            <MapPin className="h-4 w-4 text-gray-400 mr-2 mt-1 flex-shrink-0" />
+                            Office # 37, 2
+                            nd Floor, Media Com
+                            Plaza Koh-e-Noor, Faisalabad.
+                            <br />
+                          </p>
+                          <p className="flex items-center">
+                            <Phone className="h-4 w-4 text-gray-400 mr-2" />
+                            Branch Manager, <br /> Mr. Zaid Mehboob
+                            0315-4408136
+                          </p>
+                          <p className="flex items-center">
+                            <Mail className="h-4 w-4 text-gray-400 mr-2" />
+                            appraisals786@gmail.com
+                          </p>
+                          <p className="flex items-center">
+                            <Clock className="h-4 w-4 text-gray-400 mr-2" />
+                            Mon-Fri: 9:00 AM - 6:00 PM
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+
+                {/* Multan Locations */}
+
+                <Card className="border-0 shadow-lg mb-6">
+                  <CardContent className="p-6">
+                    <div className="flex items-start space-x-4">
+                      <div className="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0">
+                        <MapPin className="h-6 w-6 text-green-600" />
+                      </div>
+                      <div className="flex-1">
+                        <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">Multan Branch</h3>
+                        <br />                     <div className="space-y-2 text-gray-600 font-sans">
+                          <p className="flex items-start">
+                            <MapPin className="h-4 w-4 text-gray-400 mr-2 mt-1 flex-shrink-0" />
+                            Property No. 171/A-9, Shaheen
+                            Street, Gulgasht Colony, Multan.
+                            <br />
+                          </p>
+                          <p className="flex items-center">
+                            <Phone className="h-4 w-4 text-gray-400 mr-2" />
+                            Branch Manager, <br /> Mr. Kamran Mumtaz
+                            0341-7279010
+                            <br />
+                            0306-9170843
+                          </p>
+                          <p className="flex items-center">
+                            <Mail className="h-4 w-4 text-gray-400 mr-2" />
+                            appraisals786@gmail.com
+                          </p>
+                          <p className="flex items-center">
+                            <Clock className="h-4 w-4 text-gray-400 mr-2" />
+                            Mon-Fri: 9:00 AM - 6:00 PM
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+
+                {/* Sialkot Locations */}
+                <Card className="border-0 shadow-lg mb-6">
+                  <CardContent className="p-6">
+                    <div className="flex items-start space-x-4">
+                      <div className="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0">
+                        <MapPin className="h-6 w-6 text-green-600" />
+                      </div>
+                      <div className="flex-1">
+                        <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">Gujranwala Branch</h3>
+                        <br />                     <div className="space-y-2 text-gray-600 font-sans">
+                          <p className="flex items-start">
+                            <MapPin className="h-4 w-4 text-gray-400 mr-2 mt-1 flex-shrink-0" />
+                            Property No. 05, Street No. 08,
+                            Mandi Sheikhan, Morr Aminabad,
+                            Gujranwala.
+                            <br />
+                          </p>
+                          <p className="flex items-center">
+                            <Phone className="h-4 w-4 text-gray-400 mr-2" />
+                            Branch Manager, <br />  Mr. Usama Abdul Ghafoor
+                            0309-4108254
+                          </p>
+                          <p className="flex items-center">
+                            <Mail className="h-4 w-4 text-gray-400 mr-2" />
+                            appraisals786@gmail.com
+                          </p>
+                          <p className="flex items-center">
+                            <Clock className="h-4 w-4 text-gray-400 mr-2" />
+                            Mon-Fri: 9:00 AM - 6:00 PM
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+
+
+
+
+
+
+
+
+
+
                 
               </div>
-
-              {/* Additional Contact Info */}
-              {/* <Card className="border-0 shadow-lg bg-green-50">
-                <CardContent className="p-6">
-                  <h3 className="text-xl font-serif font-bold text-gray-900 mb-4 flex items-center">
-                    <Users className="h-6 w-6 text-green-600 mr-3" />
-                    Need Immediate Assistance?
-                  </h3>
-                  <div className="space-y-3 text-gray-700 font-sans">
-                    <p>
-                      <strong>Emergency Support:</strong> +91 98765 43200 (Available 24/7 for existing clients)
-                    </p>
-                    <p>
-                      <strong>WhatsApp Support:</strong> +91 98765 43210 (Mon-Fri: 9 AM - 9 PM)
-                    </p>
-                    <p>
-                      <strong>Client Portal Support:</strong> support@pmsinvestment.com
-                    </p>
-                  </div>
-                </CardContent>
-              </Card> */}
             </div>
           </div>
         </div>
       </section>
 
-      
+
 
       {/* Footer */}
-<footer className="bg-gray-900 text-white py-16">
-  <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+      <footer className="bg-gray-900 text-white py-16">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
 
-      {/* Company Info */}
-      <div>
-        <h3 className="text-2xl font-serif font-black text-green-400 mb-4">
-          M/s Appraisals
-        </h3>
-        <p className="text-gray-400 font-sans mb-4">
-          Providing accurate, reliable, and professional property and asset
-          evaluation services with integrity, expertise, and industry compliance.
-        </p>
-        <div className="text-sm text-gray-400 font-sans">
-          <p>Professional Property & Asset Evaluation Services</p>
-          <p>Trusted by Individuals, Businesses & Government Entities</p>
+            {/* Company Info */}
+            <div>
+              <h3 className="text-2xl font-serif font-black text-green-400 mb-4">
+                M/s Appraisals
+              </h3>
+              <p className="text-gray-400 font-sans mb-4">
+                Providing accurate, reliable, and professional property and asset
+                evaluation services with integrity, expertise, and industry compliance.
+              </p>
+              <div className="text-sm text-gray-400 font-sans">
+                <p>Professional Property & Asset Evaluation Services</p>
+                <p>Trusted by Individuals, Businesses & Government Entities</p>
+              </div>
+            </div>
+
+            {/* Services */}
+            <div>
+              <h4 className="text-lg font-serif font-bold mb-4">Services</h4>
+              <ul className="space-y-2 text-gray-400 font-sans">
+                <li>
+                  <Link href="/services/property-evaluation" className="hover:text-green-400 transition-colors">
+                    Property Evaluation
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/services/project-assessment" className="hover:text-green-400 transition-colors">
+                    Project Assessment
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/services/machinery-valuation" className="hover:text-green-400 transition-colors">
+                    Machinery Valuation
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/services/financial-analysis" className="hover:text-green-400 transition-colors">
+                    Financial & Risk Analysis
+                  </Link>
+                </li>
+              </ul>
+            </div>
+
+            {/* Company */}
+            <div>
+              <h4 className="text-lg font-serif font-bold mb-4">Company</h4>
+              <ul className="space-y-2 text-gray-400 font-sans">
+                <li>
+                  <Link href="/about" className="hover:text-green-400 transition-colors">
+                    About Us
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/about#mission" className="hover:text-green-400 transition-colors">
+                    Mission & Vision
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/services" className="hover:text-green-400 transition-colors">
+                    Our Services
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/contact" className="hover:text-green-400 transition-colors">
+                    Contact Us
+                  </Link>
+                </li>
+              </ul>
+            </div>
+
+            {/* Contact Info */}
+            <div>
+              <h4 className="text-lg font-serif font-bold mb-4">Contact Info</h4>
+              <div className="space-y-2 text-gray-400 font-sans">
+                <p>📧 appraisals786@gmail.com</p>
+                <p>📞 042-35709939, 042-35709807</p>
+                <p>📱 0308-4617881</p>
+                <p>
+                  📍 Head Office: 1st Floor, Building #99, Block K, Phase 1C,
+                  Near PTCL Office, DHA, Lahore.
+                </p>
+              </div>
+            </div>
+
+          </div>
+
+          {/* Bottom Bar */}
+          <div className="border-t border-gray-800 mt-12 pt-8 text-center">
+            <p className="text-gray-400 font-sans">
+              © {new Date().getFullYear()} M/s Appraisals. All Rights Reserved.
+            </p>
+          </div>
         </div>
-      </div>
-
-      {/* Services */}
-      <div>
-        <h4 className="text-lg font-serif font-bold mb-4">Services</h4>
-        <ul className="space-y-2 text-gray-400 font-sans">
-          <li>
-            <Link href="/services/property-evaluation" className="hover:text-green-400 transition-colors">
-              Property Evaluation
-            </Link>
-          </li>
-          <li>
-            <Link href="/services/project-assessment" className="hover:text-green-400 transition-colors">
-              Project Assessment
-            </Link>
-          </li>
-          <li>
-            <Link href="/services/machinery-valuation" className="hover:text-green-400 transition-colors">
-              Machinery Valuation
-            </Link>
-          </li>
-          <li>
-            <Link href="/services/financial-analysis" className="hover:text-green-400 transition-colors">
-              Financial & Risk Analysis
-            </Link>
-          </li>
-        </ul>
-      </div>
-
-      {/* Company */}
-      <div>
-        <h4 className="text-lg font-serif font-bold mb-4">Company</h4>
-        <ul className="space-y-2 text-gray-400 font-sans">
-          <li>
-            <Link href="/about" className="hover:text-green-400 transition-colors">
-              About Us
-            </Link>
-          </li>
-          <li>
-            <Link href="/about#mission" className="hover:text-green-400 transition-colors">
-              Mission & Vision
-            </Link>
-          </li>
-          <li>
-            <Link href="/services" className="hover:text-green-400 transition-colors">
-              Our Services
-            </Link>
-          </li>
-          <li>
-            <Link href="/contact" className="hover:text-green-400 transition-colors">
-              Contact Us
-            </Link>
-          </li>
-        </ul>
-      </div>
-
-      {/* Contact Info */}
-      <div>
-        <h4 className="text-lg font-serif font-bold mb-4">Contact Info</h4>
-        <div className="space-y-2 text-gray-400 font-sans">
-          <p>📧 appraisals786@gmail.com</p>
-          <p>📞 042-35709939, 042-35709807</p>
-          <p>📱 0308-4617881</p>
-          <p>
-            📍 Head Office: 1st Floor, Building #99, Block K, Phase 1C, 
-            Near PTCL Office, DHA, Lahore.
-          </p>
-        </div>
-      </div>
-
-    </div>
-
-    {/* Bottom Bar */}
-    <div className="border-t border-gray-800 mt-12 pt-8 text-center">
-      <p className="text-gray-400 font-sans">
-        © {new Date().getFullYear()} M/s Appraisals. All Rights Reserved.
-      </p>
-    </div>
-  </div>
-</footer>
+      </footer>
     </div>
   )
 }
