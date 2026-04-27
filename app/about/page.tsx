@@ -92,16 +92,16 @@ planning.
               Meet the experienced professionals who guide our investment strategies and client relationships.
             </p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
             <Card className="border-0 shadow-lg text-center">
               <CardContent className="pt-6">
                 <img
-                  src="/images/avatar/avatar-1.jpg"
+                 src="/images/avatar/avatar3.jpg"
                   alt="Rajesh Mehta"
                   className="w-32 h-32 rounded-full mx-auto mb-4 object-cover"
                 />
-                <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">Rajesh Mehta</h3>
-                <p className="text-green-700 font-sans mb-4">Founder & CEO</p>
+                <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">Mr. Mazhar Abbas Naqvi</h3>
+                <p className="text-green-700 font-sans mb-4">Partner</p>
                 <p className="text-gray-700 font-sans text-sm">
                   25+ years in investment management. Former VP at Goldman Sachs. CFA charterholder with expertise in
                   equity research and portfolio construction.
@@ -112,12 +112,12 @@ planning.
             <Card className="border-0 shadow-lg text-center">
               <CardContent className="pt-6">
                 <img
-                  src="/images/avatar/avatar-4.jpg"
-                  alt="Priya Sharma"
+                  src="/images/avatar/avatar3.jpg"
+                  alt="Amit Kumar"
                   className="w-32 h-32 rounded-full mx-auto mb-4 object-cover"
                 />
-                <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">Priya Sharma</h3>
-                <p className="text-green-700 font-sans mb-4">Chief Investment Officer</p>
+                <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">Mr. Haseeb Haider</h3>
+                <p className="text-green-700 font-sans mb-4">Partner</p>
                 <p className="text-gray-700 font-sans text-sm">
                   20+ years in asset management. Former fund manager at HDFC AMC. Specializes in risk management and
                   alternative investments.
@@ -128,18 +128,99 @@ planning.
             <Card className="border-0 shadow-lg text-center">
               <CardContent className="pt-6">
                 <img
-                  src="/images/avatar/avatar-3.jpg"
-                  alt="Amit Kumar"
+                  src="/images/avatar/avatar-girl.jpg"
+                  alt="Priya Sharma"
                   className="w-32 h-32 rounded-full mx-auto mb-4 object-cover"
                 />
-                <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">Amit Kumar</h3>
-                <p className="text-green-700 font-sans mb-4">Head of Research</p>
+                <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">Ms. Sabeen Yasir</h3>
+                <p className="text-green-700 font-sans mb-4">Partner</p>
                 <p className="text-gray-700 font-sans text-sm">
                   15+ years in equity research. Former analyst at Morgan Stanley. Expert in fundamental analysis and
                   sector rotation strategies.
                 </p>
               </CardContent>
             </Card>
+              <Card className="border-0 shadow-lg text-center">
+              <CardContent className="pt-6">
+                <img
+                  src="/images/avatar/avatar-girl.jpg"
+                  alt="Priya Sharma"
+                  className="w-32 h-32 rounded-full mx-auto mb-4 object-cover"
+                />
+                <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">Ms. Hurria  Yasir</h3>
+                <p className="text-green-700 font-sans mb-4">Partner</p>
+                <p className="text-gray-700 font-sans text-sm">
+                  15+ years in equity research. Former analyst at Morgan Stanley. Expert in fundamental analysis and
+                  sector rotation strategies.
+                </p>
+              </CardContent>
+            </Card>
+
+
+            <Card className="border-0 shadow-lg text-center">
+              <CardContent className="pt-6">
+                <img
+                  src="/images/avatar/avatar3.jpg"
+                  alt="Amit Kumar"
+                  className="w-32 h-32 rounded-full mx-auto mb-4 object-cover"
+                />
+                <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">Choudhary Yasir Arfat</h3>
+                <p className="text-green-700 font-sans mb-4">Chief Executive Officer</p>
+                <p className="text-gray-700 font-sans text-sm">
+                  20+ years in asset management. Former fund manager at HDFC AMC. Specializes in risk management and
+                  alternative investments.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="border-0 shadow-lg text-center">
+              <CardContent className="pt-6">
+                <img
+                  src="/images/avatar/avatar3.jpg"
+                  alt="Amit Kumar"
+                  className="w-32 h-32 rounded-full mx-auto mb-4 object-cover"
+                />
+                <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">Mr. Ashraf Ali</h3>
+                <p className="text-green-700 font-sans mb-4">General Manager</p>
+                <p className="text-gray-700 font-sans text-sm">
+                  20+ years in asset management. Former fund manager at HDFC AMC. Specializes in risk management and
+                  alternative investments.
+                </p>
+              </CardContent>
+            </Card>
+
+                <Card className="border-0 shadow-lg text-center">
+              <CardContent className="pt-6">
+                <img
+                  src="/images/avatar/avatar3.jpg"
+                  alt="Amit Kumar"
+                  className="w-32 h-32 rounded-full mx-auto mb-4 object-cover"
+                />
+                <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">Mr. Usman Ashfaq Baig</h3>
+                <p className="text-green-700 font-sans mb-4">Senior Surveyor</p>
+                <p className="text-gray-700 font-sans text-sm">
+                  20+ years in asset management. Former fund manager at HDFC AMC. Specializes in risk management and
+                  alternative investments.
+                </p>
+              </CardContent>
+            </Card>
+
+                 <Card className="border-0 shadow-lg text-center">
+              <CardContent className="pt-6">
+                <img
+                  src="/images/avatar/avatar3.jpg"
+                  alt="Amit Kumar"
+                  className="w-32 h-32 rounded-full mx-auto mb-4 object-cover"
+                />
+                <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">Mr. Zaid Mehboob Ansari</h3>
+                <p className="text-green-700 font-sans mb-4">Mechanical Engineer</p>
+                <p className="text-gray-700 font-sans text-sm">
+                  20+ years in asset management. Former fund manager at HDFC AMC. Specializes in risk management and
+                  alternative investments.
+                </p>
+              </CardContent>
+            </Card>
+            
           </div>
         </div>
       </section>
@@ -160,7 +241,7 @@ planning.
                   <div>
                     <h3 className="text-lg font-serif font-bold text-gray-900 mb-2">Deliver Accurate & Reliable Evaluations</h3>
                     <p className="text-gray-700 font-sans">
-                     To provide precise, transparent, and dependable property and asset evaluation services across residential, commercial, industrial, and government sectors.
+                     To provide precise, transparent, and dependable property and asset evaluation services across agricultural,  residential, commercial, industrial, and government sectors.
                     </p>
                   </div>
                 </div>
@@ -215,15 +296,15 @@ planning.
           </div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             <div className="text-center">
-              <div className="text-4xl font-serif font-black text-green-700 mb-2">10+</div>
+              <div className="text-4xl font-serif font-black text-green-700 mb-2">28+</div>
               <div className="text-gray-700 font-sans">Years of Experience</div>
             </div>
             <div className="text-center">
-              <div className="text-4xl font-serif font-black text-green-700 mb-2">1000+</div>
+              <div className="text-4xl font-serif font-black text-green-700 mb-2">4000+</div>
               <div className="text-gray-700 font-sans">Assets Successfully Evaluated</div>
             </div>
             <div className="text-center">
-              <div className="text-4xl font-serif font-black text-green-700 mb-2">200+</div>
+              <div className="text-4xl font-serif font-black text-green-700 mb-2">4000+</div>
               <div className="text-gray-700 font-sans">Satisfied Clients</div>
             </div>
             <div className="text-center">
@@ -317,7 +398,7 @@ planning.
         <div className="space-y-2 text-gray-400 font-sans">
           <p>📧 appraisals786@gmail.com</p>
           <p>📞 042-35709939, 042-35709807</p>
-          <p>📱 0308-4617881</p>
+          <p>📱 0325-4820000</p>
           <p>
             📍 Head Office: 1st Floor, Building #99, Block K, Phase 1C, 
             Near PTCL Office, DHA, Lahore.

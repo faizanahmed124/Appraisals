@@ -51,7 +51,7 @@ export default function ValuesCarousel() {
 
     const interval = setInterval(() => {
       emblaApi.scrollNext()
-    }, 1000)
+    }, 3000) // Change slide every 30 seconds
 
     return () => clearInterval(interval)
   }, [emblaApi])

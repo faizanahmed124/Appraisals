@@ -15,12 +15,14 @@ export default function HomePage() {
       <section className="bg-gradient-to-br from-gray-50 to-white py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
+            <h2 className="text-2xl  font-black text-gray-500 mb-3">Established since 1997</h2>
             <h1 className="text-5xl md:text-6xl font-serif font-black text-gray-900 mb-6">
-              Independent Valuation <span className="text-green-700"> You Can Trust </span>
+              Independent Evaluation <span className="text-green-700"> You Can Trust </span>
             </h1>
             <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto font-sans">
-              Evaluation , Stock Inspection, Income Estimation & Maccadum Search Report   SECP  FBR Market checking & Cheching of Personal Assets &  Expenses of People Approved by PBA (Panel | , || , |||) NAB , PEC , FI & Banking Courts 
+              Evaluation , Stock Inspection, Income Estimation & Maccadum Search Report   SECP  FBR Market checking & Cheching of Personal Assets &  Expenses of People Approved by PBA (Panel | , || , |||) NAB ,KAPRA , SBP, PCATP, PEC , NBFI Leasing Company,  FI & Banking Courts 
             </p>
+            <h2 className="text-4xl  font-bold font-black text-gray-900 mb-3">No limit / Any Amount Company</h2>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/consultation">
                 <Button size="lg" className="bg-green-600 hover:bg-green-700 text-white px-8 py-4 text-lg">
@@ -49,7 +51,7 @@ export default function HomePage() {
             <div>
               <h2 className="text-4xl font-serif font-black text-gray-900 mb-6">Who We Are</h2>
               <p className="text-lg text-gray-600 mb-6 font-sans leading-relaxed">
-              M/s Appraisals is a trusted evaluation firm providing accurate and reliable property and asset appraisal services across residential, commercial, industrial, 
+              M/s Appraisals is a trusted evaluation firm providing accurate and reliable property and asset appraisal services across agricultural, residential, commercial, industrial, 
               and government sectors. Led by experienced engineers and sector specialists, the company delivers precise valuations
                using modern technologies, market analysis, and industry best practices.
               </p>
@@ -59,7 +61,7 @@ export default function HomePage() {
               </p>
               <div className="flex items-center space-x-8">
                 <div className="text-center">
-                  <div className="text-3xl font-serif font-black text-green-600">10+</div>
+                  <div className="text-3xl font-serif font-black text-green-600">28+</div>
                   <div className="text-sm text-gray-600 font-sans">Years Experience</div>
                 </div>
                 <div className="text-center">
@@ -67,7 +69,7 @@ export default function HomePage() {
                   <div className="text-sm text-gray-600 font-sans">Total Evaluations Every Year</div>
                 </div>
                 <div className="text-center">
-                  <div className="text-3xl font-serif font-black text-green-600">70+</div>
+                  <div className="text-3xl font-serif font-black text-green-600">4000+</div>
                   <div className="text-sm text-gray-600 font-sans">Satisfied Clients</div>
                 </div>
               </div>
@@ -350,6 +352,7 @@ export default function HomePage() {
              </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+
             <Card className="border-0 shadow-lg">
               <CardContent className="pt-6">
                 <div className="flex items-center mb-4">
@@ -412,6 +415,63 @@ properties and assets, including land, infrastructure, andreal estate, to determ
                 </div>
               </CardContent>
             </Card>
+      <Card className="border-0 shadow-lg">
+        <CardContent className="pt-6">
+          <div className="flex items-center mb-4">
+            {[...Array(5)].map((_, i) => (
+              <Star key={i} className="h-5 w-5 text-amber-500 fill-current" />
+            ))}
+          </div>
+          <p className="text-gray-600 font-sans mb-4 italic">
+            "M/S Appraisals successfully valued under Enaara Developers project which is involved in processig the Commercial Land , Building , ( Apparments , Shops ) and other assets of the project."
+          </p>
+          <div className="flex items-center">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOEAAADhCAMAAAAJbSJIAAABnlBMVEUBJUcBJUnmxnMaOlUAI0McNlQcN1MBJUQAI0cAJjLXzYW9p3TmxXQAEkABJUYDJUIAGkF3d17Yx4GHiGbqz30KJDUAGkeSjWqKg2YAAzgADDG/s4PpyGwAADEAGEfBvHzMtYABKD3pxXvAuIMACzSvrXkCI021q3wAJ0HmznQACSbkzGzpwnl+gmZoaFUAGz/gz458clni0IIAACgAFTMAHjkdMTsADzkBI1AUKjFYYUnpy4MAACJsblMAAD0AHTUAEkYADyQAABAuREMAAEBCVVKuqXArSWpcZmlQUkDb05goLDgjMzIAIFPsvn7mzmZycGA5PUV2dFEQIC6vsZP0yXXnyIvuxGNqdWqHhl6Fi36ciGRcXlGakn0ADVCjpX9ETDwAESIvLTfBsZEbOT00Rk04RT3KuXCWoYgVJwATLClrZ2Osr28AHieKjlyZimAAFlSdqouFf3CJkYtLR083RznYv5LUuY4oMiC2nHtEUjLgzZg3P1GDj2lve2GTf1IDLCfe1XxgaD/JxpyHdmuYoJlGWGmisJTGyIaaqnpdfV9aAAASTElEQVR4nO2djVvbRraHNVolGqg8I4xssD3GyHbGkm0sY2QsMMSmDbQhmK/EQFoo4TYBbtI0Lf3YtuztLsu2Tf/rO5KNjSFtnRSeRX70exIw0kiaV2fmzDmjD3Mf3rp16/bfela3P+RuQQiFHtZtRggA18NqEPaw4G3utsD9t2txrbrN/c0m/G83pWuUR+h+eYTul0fofnmE7pdH6H55hO6XR+h+eYTul0fofnmE7pdH6H55hO6XR+h+eYTul0fofnmE7pdH6H55hO6XR+h+eYTul0fofnmE7pdH6H55hO6XR+h+uYvQvm+bEywVQw1R1N027iMEVNCsIKRQ7G4bNxKqyPeRTDHsbhsXEopa7f7iA6ha3W3jLkIHEWuhSGYozdHuNnEZIRMSg9vlev9STeuuvAsJ8d0YWV7Zvat2V2v3EXLFVZ3ESX6pJz0NYn4Gmv28pGfJnXschl2Mie4ixJCqpaMTSSJZsrgG+2ranyO6i5DjKA7kSZYRZpVUSaW41wgBAvIqkbI8keLEXxF7r5VSkRtZL0uEzxIS9z8EuIuKu4tQBGpwQJF4W5I/wGz659u4ixC3CSWbsPdaaSfhJOh1QvfZUKOixmGMncTPSSMulsCd/RC5rR+KFgoIZ2C9SWjKlKMWdQLOniRMPtpZm6vQxgRMTxL6Duobqe2JEkAIi+gNgK4nTCYIL5UTY1Mm4CiCULg019QDhNLmJlHyW0HZR6l1uf49QMjH4zyvPE5+PLiUNnqzlfI80fmje58ohdT2jHExjXc7YTjC+qFd+eHQEPtQSIw9KOGOGbWeIuRZfhTf2Kl0VK2nCAkTTyJzHXOGPUXIQmteIpGoM2KgZgV7ilBihPxmYsLuh8DqQxYQBIh6idARiaRtQmRYxgjAmqb2LKH26fRuGlpA61VCTnhSJqmXsiXCXiTEGMC1fF3SE1OGyqnyaq8RWpxY60uU6ySeia2ZFjV6z4YW3RtVWCwXJyvH92UIe44QosodZ/RfkbL84gcB6IJWiprHA/bH83ozIX2wKDFAXsluFo6qFh2/8YRU0wDkEBIRBFpHjvtmQk1+mJB4hrgc/6IEtJGb30ppjWoqQmyQg7RzvvPN/VDDtdAdZVNazux8GnAFoQpKMsAIAFQswo4E8M2+FKpYC++UMyQxR7WbT8gOZJiPU2ksQmqup/b+nJCNh1Tl5gbziT27fd9gQmd2EKoc9Y3HlVQf5czpcjYxhbW2HS8REimWhBhQTtTSW5Os4I3OLRqEmJrTeV5RRv8nOH/M8ofEvgBbB79MGI9FG/xINO0PN58QWMH5PMnopP7Z0406y3BXHpXa3ub3CRGgljsIIUendsts/F5cmkqVicTn9+V2V/x9QgAbLzsWbzwhp3F4blch+SdBGh4qb+a3zVb+/keE1AJs5ESI2VC+sYQNsQMJ0aHF7QqkYnqsMFtCothFK8VU5GyPZFYeGuPSTSa07ajR0rOKwMwpGs9MZ+HZ2j9opRoEMJzeH0g9ig7caELEhLmaJbIjihyocVjsxoagJtYeTB8ex+tKLLR+kwlROJlMRufCoXA0Gg2Fw3fDbEE4aTRX/74NoVpK6c6Sg3s31oaIg1z4MJaIJS4q8lEzPv2DfgjDqUaUMxodb0zD3UzC5AKRyCUVcvBPCWmbcOBGE6YyZT1+UeVZmWK7SA8QhhdW9MwlGyq5EerM3bueEKDkHZLll/PntEHipJwLIicT7g3COCn8795cxbRlmBPDJJ5RcrLTSHuGMD9Vo6rGpGJcPOKzvUe4MWVhbDFRy/KN6dlMudcI8885CDTMjChicyyTJb1HOAUbN74iCOVeJwS9Tgh6nBAxGxoNQgM7WYdNyF8kBE4+Aky3ETaq3SCMvwiw7AFCmowQ0kmYjYWovQZYJbcR2jMaZ61UeRG0sJ0ch2MrUvwCod1KAddn3XMZYWNJk5DPRauwVCoFo59d6IebjFBma0qyb+Zz3T2EL4OmzGQYshxt9MPBTz4ZYvrioAHYnvPO8p+8GnI0OCpdMyHCWGT/303ImUhUtUZMM3w01tJ7kkSU6VG9btdebzqaNqHUROZ5hb/2VkqZ4DvKPjWqCmjIJtwkup45k11X/YywpRbhZV0joc8XlN9ZwSDbeASGbcJ4PNuWXdWbQQjw2Njg48G/oOHhwX3HhiwFzjhpsPPj7QmvY57GXh3IlwvKXxJfyN1NleNKWSm3Za8o5L7T4x1FbcI37IDX+fpoaPXs7/xD/Od83RIiURsYWF8f+EtafVacz83mLml2betxo8SZ/3lWm19fX3dM3zooa0ODgwPjq8azs/1tBbp5dK1rQtF278G/INmoWiK1u+TFTmpQuSKPNOUUFajRLtVcwdxAMCjINdU4KyqzwOHKWikSse0TRRHb/+wf+Pwv+zcWm0NDY2ljFW6X0DSW8bJhgyL7T9HZVeM3AuwI9idBYLGq7bMFkflt23dT56BtaRqEtbM/3vi8wjsTIqxh55N9mYt5f8QJnACgyLEKN0vZTyGzlA84QXTjoRARIlZ95zOilqYhlvWKzSuJrChqfnsmxhCLHIs+7RcmsFMCmbE1DbfOWEOsksCiyNJahBBxXSB2PeILgqixs8xx7L+AKbUvsVj2ycdnXxbJFiIK2YLGWbFfYEFFuw7t75M825tIOa1GNYpad5vYzYT1BdGxIdtnDXDnN3RCBgyoVlM5eHFvV0MIvzQqgt2bnOHNJ4oW1CBXElSudnZATf60KuCiIbcJQcVgtuIuEWJ2WpIGgGqLUIAy2zm0YLFYKQZrlnO95sL3bbKt5lhLuLS3KyEE+OPDsfGWdj7os18RE/7qfpVhNCVvDR6tro7vfNwmNMa2TEBF7lKdMCwd5thJau2fFr/eGRhfH189OhoemK8k20/otYGQGvh1UrgmQk58uv+DoivlDXsUkzaWqCBoeCZxvG+26gGX1nZ0PZ+bbBGKxY1jE1LHJ5yvE7IgfVCI3W1/Ty9A6tP9hQIvlf2Fgq4UdgPGJUIgBFaVYd/lFnE1hByQn+YzfGxyf39+evd4ikLWbaIx3r9PmZvFjTZlhP0ruxOtvUFhe1nZtjTr4vNLyFKrw5nCN8xXtRZxdOTbE15/PKd9u6OQsn8KaLDjWQvWBaMR8l2lq2H+HQiZH5/KE2khiiEtvv/oJfMo0CbkT78vMvfe8J04PJrZMVsX5mn4Dk9SPkovVwqE/Lz0qtoxnsGlE0kfHwFq8rFCCrslijqqpdboB/56eUu+VsLsQlVg3s7cqrCRAorJGL/J55eKtHlLSIOwtTe6XyCksFTjLj2DptW29TgpGOA8O5wsSPqArKqWObqpFx4EtY4zo9G7X/B8JhW9VkJpwecM1UVNYGMhI7RvGhxdEhplgFiKMMLWLUDhIfty4ZDv8vuOcHQhmyHxgY6HtxzCYRloom9QryvzRmdQBjSzkNVJeb/Ld5q8PSGd8m/WF3z2ZLUdoHBsOA/Hlv0rPDkNCBCwHJBiX0rfCTuugMUD3Ev/8oJE8kWtoz8BThTpg5O/H2SysTk2Ira77WQhrg8HLSTKOZ1X5oXOZ55gcVZ5zx8nQzKCzbd+XS0hR/v6M/GFqJMKAw1AFn+FD5a/90tZ6fWUYb++iWqhFDOC6BxdBMVZ/YcfmdPYki+cdQCDR/pwTq8XngTZYHm2tkEoUxaZ3deJf1IQO21oRsr3F/iV4zlA4TX4UodwJZ66x2maqo0g1WIRjOlXtLX+eH0lMsX6Ij5PyMK1vYg+Gzqok1ioY08sMqHmsbRf8RNpN0Tb0XObUN7SyW76Ylj9bfm79LSe1XNBCOE1EW5mFybMUDL8cCuoMktyRb+i+n7sjy/ziSUWVDUIDYdQhPCJcrznG+KJ0tlzMICVbX00Xd3N1PNTRchdJMSAdeDjb1QKOzyNOaQMykm/lFkIaZheEyFfJ6MHsdhBfyrEmhJFlVh5Sa1unzB/cqoJatOGuGHD0lBmyKysKXz2ixLm2pAIanO7mQHB2GbuZKzCne+HUsOGlQ39KHyekAXZqC+f39eqr4he+EdAvS5CUs+kEpGIXxkyKYubhcoo/wHE5nbBvtc1EKiJpV1lINh82mzvuPAEwomIpOfTKmiP+pSqt8vHDygNH2T5RBSIZ/4ELtmE0dKcmSr/X7KjSpqFiz9JkSSm+1JG3zG5t/Cnb9cP+YWoL2S+P/jYV2PuVAjYhJrmy+V51hcDNVA9IwTqlwN6ZMayfD+tSPpPxXPvAAS0tLPy2T3VKu3oUmF+BJ63YWbj76n3/Pqre2pHC2WtciKirFZlGo5keX/xDTHE1RDWlxfCKuLkXz4OsjTNEqby/LzB0gzf7MlGnSTSmq9lQzUUWfnn88mlyX0lqyfS57oUiwv8mfXA90tL93WJ/BA+70ulzOjCHeaBTvatjipBkT5RCt8/fb70/FWdZFa7fWfiWxPy2QUfgCwrvYU0CJqEUOij4e1+wpPPbMfSJITf5rPlxbyymC/rK+V9o/1yNavvBV8ubBz35/MKkTa+72ylRzPhmQRf9j+E5x/GoKr8ihTy+f7+ciFDpMRMl+/bextCEdM+PxsPfWyQEpEFmB8AMLChb7PwmC0ycwXCx+8kv6jPyvZd6tCXIpH12dn12fFXCsnshMWWb4Bmqp5aX18dmB1fUMjy45Ez8zq+dICdsbU8UVJhS214TFsWermoD82ur66vzx6Q7MmPQVHsJr9/S8KATVhq1IcNFQ5h5oXQuD2yOlsg2ZWFYZuQjXiwclze9o0ER0aCIdZ9/Q8tsUX4QXljyTdSHSnK/2KR7utwy4ZNQpQcW1lWhpJWO29C8qqSmJDN6sjIlx8pdX03hLrke3tCn0OoFWvsHBqTG5ltwbnaqdJq7iSbXYlLtg0BKK7r/WmqMmnVx9lsZqCqnRGGh+qRNFuuUfuiIClMB88TDrOwFic/2yTKbBWIZ4TaxKgyGLAvnIjaXp6QPMuhukV821YasgmpsSWzFmQTbhWd1QyxNH2yTHibUADa+zE2PAvOtQ51bSPDJ+aoHUqyrsVGEWVWboR+1n1Fz35uJwuIOxsPWWqCYaC/Xi/cN1qEcD6Tx7RWw1YNl4YUoh/tiUC4WkIO1ybZyUtEKWLB8sSjtGUBlqfrq5aAWIRmz4CZ/86TuD5rUCoG7xfytyyKEUZWX/LOSjY//WWtxkJZAci5eL4iM3OIjKQyKsVP1lg+ZrFuHXxWlvT/+CiwcOWbgkSOlwz7phuOWrXQD2Q3xLIa5sg1+I/jOolENbUmdPWe3a4JVfitzrNkMFQqlZK5U1PURPT0ZPOfhoFRo1OgEHM35RdQBX0TC5lY9F+O/7TwyCrLP2J7farIBQJaOkZSZmOAgII5mMlkfpjBqoo0NTDNk5WhotYXENXQ4/KmfrpkivYrg/umnvtXZmV7OtHW+7EMyczKKqvAVc4mQhgdZ8kg8aeYEoU7Jcp9mXzRf/L5XqnSzAE0UM2V+Rey6pvJleuvQkXHhVBEZzbK9fJRqCSKwdLEcHnjP427ghGAQlFfzm6MTzD3Qqv3huNZJfL+XQrYSYoOsxazkQuHDSSUSqm4sh/FzRmakdmNeNa/f6+IrpRQ+Onw9CCSyC8u+vN+f35Mtl5+/dvpgX/x0c+/CMCZAdZUGsotbhsjh7+eHhy8/nnL5kCiEPjl9HW/vz9xOEmfHv6aP4idHn5k2Gsglbf6j/v9r786VGvG1m+n/ZF+tr95ZmwES/O73/mPH7GN5r+KvY69/u3nf3ANI5YOF/uPT14ffm1cKSEoGtFkcmIiXUkHAoFKEauC/DIUjUbTgQpyCJGlqaj4rE8VVHMmenfG7HO8LLW0YnIiGjIrxaIIKmYpGk6bzlwLYkmQGQrthcJ7ewBT2YjO3E0mw4EAxBZLNo3whBmeq0BcZNvfjc69DKAGIZpLRtOsXOVqbdhGZZ6tWb7Rm1rbOv3ejjJBsxxoLeW488foPNrFY4M3Lu1iwe/ouu5UeIsk/JrlEbZkN853vVPhmnR1hM71w0AAP++7WcJsgLo6wvBpv9/ff6N0uuc80XZVhOajhfdS790o7T58w/vO3p1Q9Pk+rfpujEolX9UHgdpFX+zS0yBRY60eC+JNERYRpGI3349wk96LcT3yCN0vj9D98gjdL4/Q/fII3S+P0P3yCN0vj9D98gjdL4/Q/fII3S+P0P3yCN0vj9D98gjdL4/Q/fII3S+P0P3yCN0vj9D98gjdL4/Q/fII3S+P0P3yCN0vj9D98ghdL3ib+/BWb+vD/wd1w3aRPkeEXQAAAABJRU5ErkJggg==" alt="client"   className="w-14 h-14 rounded-full mr-4" />
+            <div>
+              <div className="font-serif font-bold text-gray-900">Enaara Developers</div>
+              
+            </div>
+          </div>
+        </CardContent>
+      </Card>
+      <Card className="border-0 shadow-lg">
+        <CardContent className="pt-6">
+          <div className="flex items-center mb-4">
+            {[...Array(5)].map((_, i) => (
+              <Star key={i} className="h-5 w-5 text-amber-500 fill-current" />
+            ))}
+          </div>
+          <p className="text-gray-600 font-sans mb-4 italic">
+            "M/S Appraisals successfully valued the   Flying Cement, which involved assessing the tangible assets toprovide a comprehensive evaluation report."
+          </p>
+          <div className="flex items-center">
+           <img src="data:image/png;base64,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" alt="client"   className="w-16 h-16 rounded-full mr-4" />
+            <div>
+              <div className="font-serif font-bold text-gray-900">Flying Cement</div>
+              
+            </div>
+          </div>
+        </CardContent>
+      </Card>
+      <Card className="border-0 shadow-lg">
+        <CardContent className="pt-6">
+          <div className="flex items-center mb-4">
+            {[...Array(5)].map((_, i) => (
+              <Star key={i} className="h-5 w-5 text-amber-500 fill-current" />
+            ))}
+          </div>
+          <p className="text-gray-600 font-sans mb-4 italic">
+            "M/S Appraisals successfully valued the Islamabad Marriott Hotel, which involved assessing the tangible assets toprovide a comprehensive evaluation report."
+          </p>
+          <div className="flex items-center">
+<img src="https://media.licdn.com/dms/image/v2/C560BAQGVtBPYnX3c5g/company-logo_200_200/company-logo_200_200/0/1630652408374?e=2147483647&v=beta&t=sojzR05qdU-3wxV9StHKPLeXKEcsVFdQNKzW0CbYDFc" alt="client"   className="w-14 h-14 rounded-full mr-4" />
+            <div>
+              <div className="font-serif font-bold text-gray-900">Islamabad Marriott Hotel</div>
+              
+            </div>
+          </div>
+        </CardContent>
+      </Card>
           </div>
         </div>
       </section>
@@ -422,7 +482,7 @@ properties and assets, including land, infrastructure, andreal estate, to determ
           <div className="text-center mb-16">
             <h2 className="text-4xl font-serif font-black text-gray-900 mb-4">Plans & Fees Overview</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto font-sans">
-              Transparent pricing structure designed to align our success with yours.
+            Transparent pricing structure designed to align our success with yours.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -701,7 +761,7 @@ properties and assets, including land, infrastructure, andreal estate, to determ
         <div className="space-y-2 text-gray-400 font-sans">
           <p>📧 appraisals786@gmail.com</p>
           <p>📞 042-35709939, 042-35709807</p>
-          <p>📱 0308-4617881</p>
+          <p>📱 0325-4820000</p>
           <p>
             📍 Head Office: 1st Floor, Building #99, Block K, Phase 1C, 
             Near PTCL Office, DHA, Lahore.

@@ -26,5 +26,5 @@ bun dev
 ## Author 
 ```
 Design and code is completely written by Faizan 
-```
+<img src="" alt="client"   className="w-14 h-14 rounded-full mr-4" />
 

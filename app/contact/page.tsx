@@ -321,7 +321,8 @@ export default function ContactPage() {
                           </p>
                           <p className="flex items-center">
                             <Phone className="h-4 w-4 text-gray-400 mr-2" />
-                            042-35709939, 35709807
+                            042-35709939, 35709807  , 
+                            0325-4820000
                           </p>
                           <p className="flex items-center">
                             <Mail className="h-4 w-4 text-gray-400 mr-2" />
@@ -448,6 +449,38 @@ export default function ContactPage() {
                   </CardContent>
                 </Card>
 
+
+                <Card className="border-0 shadow-lg mb-6">
+                  <CardContent className="p-6">
+                    <div className="flex items-start space-x-4">
+                      <div className="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0">
+                        <MapPin className="h-6 w-6 text-green-600" />
+                      </div>
+                      <div className="flex-1">
+                        <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">Peshawar Branch</h3>
+                        <br />                     <div className="space-y-2 text-gray-600 font-sans">
+                       
+                          <p className="flex items-center">
+                            <Phone className="h-4 w-4 text-gray-400 mr-2" />
+                            Branch Manager, <br /> Muhammad Saeed
+                            0341-7279010
+                            <br />
+                            0306-9170843
+                          </p>
+                          <p className="flex items-center">
+                            <Mail className="h-4 w-4 text-gray-400 mr-2" />
+                            appraisals786@gmail.com
+                          </p>
+                          <p className="flex items-center">
+                            <Clock className="h-4 w-4 text-gray-400 mr-2" />
+                            Mon-Fri: 9:00 AM - 6:00 PM
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+
                 {/* Sialkot Locations */}
                 <Card className="border-0 shadow-lg mb-6">
                   <CardContent className="p-6">
@@ -465,11 +498,7 @@ export default function ContactPage() {
                             Gujranwala.
                             <br />
                           </p>
-                          <p className="flex items-center">
-                            <Phone className="h-4 w-4 text-gray-400 mr-2" />
-                            Branch Manager, <br />  Mr. Usama Abdul Ghafoor
-                            0309-4108254
-                          </p>
+                          
                           <p className="flex items-center">
                             <Mail className="h-4 w-4 text-gray-400 mr-2" />
                             appraisals786@gmail.com
@@ -582,7 +611,7 @@ export default function ContactPage() {
               <div className="space-y-2 text-gray-400 font-sans">
                 <p>📧 appraisals786@gmail.com</p>
                 <p>📞 042-35709939, 042-35709807</p>
-                <p>📱 0308-4617881</p>
+                <p>📱 0325-4820000</p>
                 <p>
                   📍 Head Office: 1st Floor, Building #99, Block K, Phase 1C,
                   Near PTCL Office, DHA, Lahore.
